@@ -776,6 +776,19 @@
         .h-icon { width: 34px; height: 34px; border-radius: 10px; }
         .h-icon svg { width: 19px; height: 19px; }
       }
+      /* Tags do calendário: formato e funil */
+      .cal-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+      .cal-tag {
+        display: inline-block; border-radius: 999px; padding: 3px 11px;
+        font-size: .76rem; font-weight: 800; line-height: 1.5; white-space: nowrap;
+      }
+      .cal-tag.fmt-reel { background: var(--wine); color: #fdf3ee; }
+      .cal-tag.fmt-carrossel { background: var(--wine-soft); color: var(--wine-deep); border: 1px solid var(--rose-light); }
+      .cal-tag.fun-topo { background: var(--surface-2); color: var(--wine-deep); border: 1px solid var(--line); }
+      .cal-tag.fun-meio { background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+      .cal-tag.fun-fundo { background: var(--good-soft); color: var(--good); border: 1px solid var(--line); }
+      .cal-headline { font-weight: 700; color: var(--ink); }
+      .cal-note { margin: 14px 22px 8px; color: var(--muted); font-size: .93rem; }
     </style>
   </head>
   <body>
@@ -874,8 +887,8 @@
               <button type="button" data-goto="benchmark"><span class="tn">03</span><span><span class="tt">Benchmark das contas grandes</span><span class="td">As 11 contas de referência do nicho: o que funciona, o que copiar e o que não copiar.</span></span><span class="arr">→</span></button>
               <button type="button" data-goto="pesquisa"><span class="tn">04</span><span><span class="tt">O que a pesquisa de benchmarking trouxe</span><span class="td">Os 5 aprendizados da pesquisa de 07/12/2026, novos perfis, 10 territórios, 15 ideias e 6 experimentos.</span></span><span class="arr">→</span></button>
               <button type="button" data-goto="perfis"><span class="tn">05</span><span><span class="tt">Perfis analisados</span><span class="td">Os 25 perfis da pesquisa, um a um: foto, números, o que foi levantado, o que copiar e o que não copiar.</span></span><span class="arr">→</span></button>
-              <button type="button" data-goto="plano"><span class="tn">06</span><span><span class="tt">Plano de 90 dias</span><span class="td">A decisão de substituir o calendário antigo, a nova grade de 12 conteúdos por mês, só descoberta e investigação, as três fases e o cronograma.</span></span><span class="arr">→</span></button>
-              <button type="button" data-goto="formato"><span class="tn">07</span><span><span class="tt">Formato e ganchos</span><span class="td">Reel selfie, carrossel curto, Stories, e os 10 ganchos na voz da paciente.</span></span><span class="arr">→</span></button>
+              <button type="button" data-goto="plano"><span class="tn">06</span><span><span class="tt">Plano de 90 dias</span><span class="td">O calendário novo dos 90 dias: 36 headlines na voz da paciente, 22 Reels e 14 carrosséis, funil 10 topo, 20 meio e 6 fundo, as três fases e o cronograma.</span></span><span class="arr">→</span></button>
+              <button type="button" data-goto="formato"><span class="tn">07</span><span><span class="tt">Formato e ganchos</span><span class="td">A divisão 22 Reels e 14 carrosséis, Reel selfie, carrossel de 6 cards, Stories, e os ganchos na voz da paciente.</span></span><span class="arr">→</span></button>
               <button type="button" data-goto="google"><span class="tn">08</span><span><span class="tt">Google e Doctoralia</span><span class="td">Google Meu Negócio estruturado, rotina de avaliações e a Doctoralia mantida e otimizada.</span></span><span class="arr">→</span></button>
               <button type="button" data-goto="metricas"><span class="tn">09</span><span><span class="tt">Métricas</span><span class="td">O que olhar toda semana e todo mês, compartilhamento como métrica principal.</span></span><span class="arr">→</span></button>
               <button type="button" data-goto="proximos"><span class="tn">10</span><span><span class="tt">Próximos passos · Anexos</span><span class="td">As quatro decisões para começar, o que não vamos fazer (CFM) e a planilha completa.</span></span><span class="arr">→</span></button>
@@ -993,7 +1006,7 @@
                   <p class="big">A crença a corrigir: “todo nódulo tem a mesma chance de ser algo maligno”.</p>
                   <p>Não tem. Cada alteração tem um contexto, uma probabilidade e uma conduta, e explicar isso, com calma e clareza, é o coração do conteúdo. Seu diferencial é o <strong>acolhimento</strong>: é ele que transforma medo em próximo passo.</p>
                 </div>
-                <p style="margin-bottom:0">Guarde estas perguntas: elas são, palavra por palavra, os <button type="button" class="xlink" data-goto="formato">ganchos</button> da seção de formato, e são as mesmas que as contas grandes do <button type="button" class="xlink" data-goto="benchmark">benchmark</button> usam para abrir os conteúdos que mais circulam.</p>
+                <p style="margin-bottom:0">Guarde estas perguntas: é nesta voz, a da paciente, que nascem as 36 headlines do calendário novo, dor ou curiosidade, simples e sem termo técnico por fora. O assunto técnico vive dentro do post, onde você explica com calma.</p>
               </div>
             </details>
 
@@ -1025,7 +1038,7 @@
               <div class="exp-body">
                 <ul>
                   <li>Você: Ana Clara Coelho, médica, <strong>CRM 86330 · RQE 61630 · RQE 70028</strong>;</li>
-                  <li>Formada em Medicina pela Universidade de Itaúna (2015–2020);</li>
+                  <li>Formada em Medicina pela Universidade de Itaúna (2015-2020);</li>
                   <li>Residência em Ginecologia e Obstetrícia pelo IPSEMG;</li>
                   <li>Mastologista desde 2024;</li>
                   <li><strong>1º lugar na residência de Mastologia do IPSEMG em 2026</strong>;</li>
@@ -1109,15 +1122,15 @@
               <h4>Idade do público atual</h4>
               <p class="csub">Participação de cada faixa etária entre os seguidores. Passe o mouse ou toque numa barra para ver o valor exato.</p>
               <svg viewBox="0 0 640 252" role="presentation">
-                <g class="bar-row" tabindex="0"><title>18–24 anos: 2,2% dos seguidores</title><text class="lbl" x="0" y="18">18–24</text><rect class="bar" x="200" y="4" width="15" height="20" rx="4" fill="#d9a7ae"/><text class="val" x="223" y="18">2,2%</text></g>
-                <g class="bar-row" tabindex="0"><title>25–34 anos: 54,5% dos seguidores, a faixa dominante</title><text class="lbl" x="0" y="54">25–34</text><rect class="bar" x="200" y="40" width="380" height="20" rx="4" fill="#7c2d43"/><text class="val" x="588" y="54">54,5%</text></g>
-                <g class="bar-row" tabindex="0"><title>35–44 anos: 26,7% dos seguidores</title><text class="lbl" x="0" y="90">35–44</text><rect class="bar" x="200" y="76" width="186" height="20" rx="4" fill="#b76e79"/><text class="val" x="394" y="90">26,7%</text></g>
-                <g class="bar-row" tabindex="0"><title>45–54 anos: 9,7% dos seguidores, núcleo da paciente ideal</title><text class="lbl" x="0" y="126">45–54</text><rect class="bar" x="200" y="112" width="68" height="20" rx="4" fill="#5d7a4e"/><text class="val" x="276" y="126">9,7%</text></g>
-                <g class="bar-row" tabindex="0"><title>55–64 anos: 4,7% dos seguidores</title><text class="lbl" x="0" y="162">55–64</text><rect class="bar" x="200" y="148" width="33" height="20" rx="4" fill="#5d7a4e"/><text class="val" x="241" y="162">4,7%</text></g>
+                <g class="bar-row" tabindex="0"><title>18-24 anos: 2,2% dos seguidores</title><text class="lbl" x="0" y="18">18-24</text><rect class="bar" x="200" y="4" width="15" height="20" rx="4" fill="#d9a7ae"/><text class="val" x="223" y="18">2,2%</text></g>
+                <g class="bar-row" tabindex="0"><title>25-34 anos: 54,5% dos seguidores, a faixa dominante</title><text class="lbl" x="0" y="54">25-34</text><rect class="bar" x="200" y="40" width="380" height="20" rx="4" fill="#7c2d43"/><text class="val" x="588" y="54">54,5%</text></g>
+                <g class="bar-row" tabindex="0"><title>35-44 anos: 26,7% dos seguidores</title><text class="lbl" x="0" y="90">35-44</text><rect class="bar" x="200" y="76" width="186" height="20" rx="4" fill="#b76e79"/><text class="val" x="394" y="90">26,7%</text></g>
+                <g class="bar-row" tabindex="0"><title>45-54 anos: 9,7% dos seguidores, núcleo da paciente ideal</title><text class="lbl" x="0" y="126">45-54</text><rect class="bar" x="200" y="112" width="68" height="20" rx="4" fill="#5d7a4e"/><text class="val" x="276" y="126">9,7%</text></g>
+                <g class="bar-row" tabindex="0"><title>55-64 anos: 4,7% dos seguidores</title><text class="lbl" x="0" y="162">55-64</text><rect class="bar" x="200" y="148" width="33" height="20" rx="4" fill="#5d7a4e"/><text class="val" x="241" y="162">4,7%</text></g>
                 <g class="bar-row" tabindex="0"><title>65 anos ou mais: 2,2% dos seguidores</title><text class="lbl" x="0" y="198">65+</text><rect class="bar" x="200" y="184" width="15" height="20" rx="4" fill="#5d7a4e"/><text class="val" x="223" y="198">2,2%</text></g>
-                <text class="axis" x="0" y="238">Faixa 13–17 anos: 0% · Barras verdes = 45 anos ou mais, a idade da paciente ideal</text>
+                <text class="axis" x="0" y="238">Faixa 13-17 anos: 0% · Barras verdes = 45 anos ou mais, a idade da paciente ideal</text>
               </svg>
-              <div class="chart-note"><p><strong>Só 16,6% do público tem 45 anos ou mais</strong> (9,7% + 4,7% + 2,2%), justamente a faixa da paciente ideal. Mais da metade (54,5%) tem 25–34 anos.</p></div>
+              <div class="chart-note"><p><strong>Só 16,6% do público tem 45 anos ou mais</strong> (9,7% + 4,7% + 2,2%), justamente a faixa da paciente ideal. Mais da metade (54,5%) tem 25-34 anos.</p></div>
             </div>
 
             <div class="chart" role="img" aria-label="Gráfico de rosca de gênero dos seguidores: mulheres 59,7%, homens 40,3%.">
@@ -1148,12 +1161,12 @@
                       <tr><th>Faixa etária</th><th>Participação</th><th>Leitura</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="Faixa etária">13–17</td><td data-label="Participação">0%</td><td data-label="Leitura">sem observação</td></tr>
-                      <tr><td data-label="Faixa etária">18–24</td><td data-label="Participação">2,2%</td><td data-label="Leitura">sem observação</td></tr>
-                      <tr><td data-label="Faixa etária">25–34</td><td data-label="Participação">54,5%</td><td data-label="Leitura">Mais da metade do público, bem abaixo da idade da paciente ideal</td></tr>
-                      <tr><td data-label="Faixa etária">35–44</td><td data-label="Participação">26,7%</td><td data-label="Leitura">Faixa de transição: é aqui que a paciente de 40+ começa a aparecer</td></tr>
-                      <tr><td data-label="Faixa etária">45–54</td><td data-label="Participação">9,7%</td><td data-label="Leitura">Núcleo da paciente ideal, hoje, menos de 1 em cada 10 seguidores</td></tr>
-                      <tr><td data-label="Faixa etária">55–64</td><td data-label="Participação">4,7%</td><td data-label="Leitura">sem observação</td></tr>
+                      <tr><td data-label="Faixa etária">13-17</td><td data-label="Participação">0%</td><td data-label="Leitura">sem observação</td></tr>
+                      <tr><td data-label="Faixa etária">18-24</td><td data-label="Participação">2,2%</td><td data-label="Leitura">sem observação</td></tr>
+                      <tr><td data-label="Faixa etária">25-34</td><td data-label="Participação">54,5%</td><td data-label="Leitura">Mais da metade do público, bem abaixo da idade da paciente ideal</td></tr>
+                      <tr><td data-label="Faixa etária">35-44</td><td data-label="Participação">26,7%</td><td data-label="Leitura">Faixa de transição: é aqui que a paciente de 40+ começa a aparecer</td></tr>
+                      <tr><td data-label="Faixa etária">45-54</td><td data-label="Participação">9,7%</td><td data-label="Leitura">Núcleo da paciente ideal, hoje, menos de 1 em cada 10 seguidores</td></tr>
+                      <tr><td data-label="Faixa etária">55-64</td><td data-label="Participação">4,7%</td><td data-label="Leitura">sem observação</td></tr>
                       <tr><td data-label="Faixa etária">65+</td><td data-label="Participação">2,2%</td><td data-label="Leitura">sem observação</td></tr>
                     </tbody>
                   </table>
@@ -1200,7 +1213,7 @@
                   <li>Nos últimos 30 dias, o padrão se repete;</li>
                   <li><strong>“6 anos em 6 fotos”</strong> (18/10) teve 2,2 mil visualizações, 170 curtidas e 33 comentários;</li>
                   <li><strong>“Gratidão por viver o que...”</strong> teve 1,7 mil visualizações e 94 curtidas;</li>
-                  <li>São conteúdos bonitos e humanos, mas <strong>quase todos os conteúdos dos últimos 30 dias trouxeram 0–1 seguidor</strong>.</li>
+                  <li>São conteúdos bonitos e humanos, mas <strong>quase todos os conteúdos dos últimos 30 dias trouxeram 0-1 seguidor</strong>.</li>
                 </ul>
               </div>
             </details>
@@ -1327,7 +1340,7 @@
             </div>
 
             <div class="callout">
-              <p class="big">Quando postar: o público está mais ativo às 18h–21h, de domingo a terça.</p>
+              <p class="big">Quando postar: o público está mais ativo às 18h-21h, de domingo a terça.</p>
               <ul style="margin-bottom:0">
                 <li>O pico de atividade é às <strong>18h</strong>, com <strong>12h, 15h e 21h</strong> também altos;</li>
                 <li>Os dias de pico são <strong>domingos, segundas e terças, entre 18h e 21h</strong>;</li>
@@ -1532,7 +1545,7 @@
                 <ul style="margin-bottom:0">
                   <li>O padrão que se repete nos conteúdos que funcionam é simples: <strong>pergunta real + resposta curta + rosto + próximo passo</strong>;</li>
                   <li>Ajuste importante para o tamanho atual do seu perfil: em perfis pequenos, é o <strong>carrossel</strong> que tende a crescer mais que o Reel;</li>
-                  <li>Por isso as séries em carrossel ganham peso no plano.</li>
+                  <li>Por isso o calendário equilibra os dois formatos para você: <strong>22 Reels selfie de até 30s</strong>, que trazem descoberta, e <strong>14 carrosséis de 6 cards</strong>, que constroem a biblioteca salva do seu perfil.</li>
                 </ul>
               </div>
               <div class="card">
@@ -1600,7 +1613,7 @@
             </details>
 
             <h3>15 ideias originais da pesquisa</h3>
-            <p>Todas nascem dos territórios e dos padrões acima, no formato que a pesquisa validou: <strong>Reel selfie de até 30 segundos</strong> ou <strong>carrossel de 5–6 cards</strong>. Nenhuma promete resultado, e nenhuma usa “Agende sua consulta” como CTA principal.</p>
+            <p>Todas nascem dos territórios e dos padrões acima, no formato que a pesquisa validou: <strong>Reel selfie de até 30 segundos</strong> ou <strong>carrossel de 6 cards</strong>. Nenhuma promete resultado, e nenhuma usa “Agende sua consulta” como CTA principal.</p>
             <details class="exp">
               <summary>Ver as 15 ideias <span class="hint">tema, hook, formato, objetivo e dor</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
@@ -1613,18 +1626,18 @@
                       <tr><td data-label="#">1</td><td data-label="Tema">Segunda opinião</td><td data-label="Hook">“Você saiu da consulta mais confusa do que entrou?”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Intenção de consulta</td><td data-label="Dor">Saiu da consulta sem entender a conduta</td></tr>
                       <tr><td data-label="#">2</td><td data-label="Tema">Vergonha de trocar de médico</td><td data-label="Hook">“Dra., estou envergonhada porque passei por outro médico.”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Identificação e confiança</td><td data-label="Dor">Vergonha de buscar uma segunda avaliação</td></tr>
                       <tr><td data-label="#">3</td><td data-label="Tema">Mamas densas, segunda versão</td><td data-label="Hook">“Se o seu laudo diz mamas densas, não é doença.”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Descoberta: tema emergente de 2026</td><td data-label="Dor">O laudo diz “mamas densas” e ela não sabe o que isso significa</td></tr>
-                      <tr><td data-label="#">4</td><td data-label="Tema">Como é a primeira consulta comigo</td><td data-label="Hook">“Como é a primeira consulta comigo”</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Objetivo">Confiança e intenção de consulta</td><td data-label="Dor">Não sabe o que esperar da primeira consulta</td></tr>
+                      <tr><td data-label="#">4</td><td data-label="Tema">Como é a primeira consulta comigo</td><td data-label="Hook">“Como é a primeira consulta comigo”</td><td data-label="Formato">Carrossel · 6 cards</td><td data-label="Objetivo">Confiança e intenção de consulta</td><td data-label="Dor">Não sabe o que esperar da primeira consulta</td></tr>
                       <tr><td data-label="#">5</td><td data-label="Tema">Quimioterapia para todas?</td><td data-label="Hook">“Toda mulher com câncer de mama precisa fazer quimioterapia?”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Desfazer o medo com dado</td><td data-label="Dor">Medo de que todo diagnóstico signifique quimioterapia</td></tr>
-                      <tr><td data-label="#">6</td><td data-label="Tema">O caminho do laudo</td><td data-label="Hook">“O que acontece com o seu exame depois que ele sai daqui?”</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Objetivo">Salvamentos: conteúdo de biblioteca</td><td data-label="Dor">Não entende o que acontece com o exame entre a biópsia e a conduta</td></tr>
+                      <tr><td data-label="#">6</td><td data-label="Tema">O caminho do laudo</td><td data-label="Hook">“O que acontece com o seu exame depois que ele sai daqui?”</td><td data-label="Formato">Carrossel · 6 cards</td><td data-label="Objetivo">Salvamentos: conteúdo de biblioteca</td><td data-label="Dor">Não entende o que acontece com o exame entre a biópsia e a conduta</td></tr>
                       <tr><td data-label="#">7</td><td data-label="Tema">Tomossíntese, mamografia 3D</td><td data-label="Hook">“Tomossíntese: a mamografia 3D, explicada”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Autoridade em exames</td><td data-label="Dor">Ouviu falar da mamografia 3D e não sabe quando ela é indicada</td></tr>
                       <tr><td data-label="#">8</td><td data-label="Tema">A pesquisa das 2h da manhã</td><td data-label="Hook">“São 2h da manhã e você está no Google.”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Identificação</td><td data-label="Dor">Ansiedade noturna pesquisando o próprio exame</td></tr>
                       <tr><td data-label="#">9</td><td data-label="Tema">Medo da recidiva</td><td data-label="Hook">“O tratamento acabou. E agora o medo ficou.”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Acolhimento no pós-tratamento</td><td data-label="Dor">Medo de o câncer voltar depois do fim do tratamento</td></tr>
-                      <tr><td data-label="#">10</td><td data-label="Tema">Menopausa depois do câncer, o que mudou em 2026</td><td data-label="Hook">“Menopausa depois do câncer: o que mudou em 2026” (MENOMEC)</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Objetivo">Autoridade atualizada: território vazio</td><td data-label="Dor">Sintomas da menopausa depois do câncer, sem saber o que pode ou não pode fazer</td></tr>
+                      <tr><td data-label="#">10</td><td data-label="Tema">Menopausa depois do câncer, o que mudou em 2026</td><td data-label="Hook">“Depois do tratamento, minha menopausa ficou mais difícil. Tem o que fazer?” (MENOMEC, mês 3, ordem 7, só vai ao ar com a sua validação clínica)</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Autoridade atualizada: território vazio</td><td data-label="Dor">Sintomas da menopausa depois do câncer, sem saber o que pode ou não pode fazer</td></tr>
                       <tr><td data-label="#">11</td><td data-label="Tema">Mamografia ou ultrassom?</td><td data-label="Hook">“Mamografia ou ultrassom? A resposta está no vídeo.”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Retenção: resposta dentro do vídeo</td><td data-label="Dor">Não sabe qual exame fazer, nem por quê</td></tr>
                       <tr><td data-label="#">12</td><td data-label="Tema">Linfedema</td><td data-label="Hook">“E se o braço inchar?”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Educar o pós-operatório</td><td data-label="Dor">Medo do inchaço no braço depois da cirurgia</td></tr>
-                      <tr><td data-label="#">13</td><td data-label="Tema">Os nomes que assustam no laudo</td><td data-label="Hook">“O nome assusta, mas o que ele quer dizer é isto”, CDIS, cisto, fibroadenoma</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Objetivo">Salvamentos: série “O que o seu laudo quer dizer”</td><td data-label="Dor">Termos técnicos do laudo que parecem sentença</td></tr>
+                      <tr><td data-label="#">13</td><td data-label="Tema">Os nomes que assustam no laudo</td><td data-label="Hook">“O nome assusta, mas o que ele quer dizer é isto”, CDIS, cisto, fibroadenoma</td><td data-label="Formato">Carrossel · 6 cards</td><td data-label="Objetivo">Salvamentos: série “O que o seu laudo quer dizer”</td><td data-label="Dor">Termos técnicos do laudo que parecem sentença</td></tr>
                       <tr><td data-label="#">14</td><td data-label="Tema">Biópsia</td><td data-label="Hook">“Eu sei, ninguém quer ouvir isto.”</td><td data-label="Formato">Reel selfie · até 30s</td><td data-label="Objetivo">Validar a resistência antes de acalmar</td><td data-label="Dor">Medo e resistência diante da indicação de biópsia</td></tr>
-                      <tr><td data-label="#">15</td><td data-label="Tema">Preparação para a consulta</td><td data-label="Hook">“O que levar para a consulta, e o que deixar em casa.”</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Objetivo">Utilidade e salvamentos</td><td data-label="Dor">Não sabe como se preparar para aproveitar a consulta</td></tr>
+                      <tr><td data-label="#">15</td><td data-label="Tema">Preparação para a consulta</td><td data-label="Hook">“O que levar para a consulta, e o que deixar em casa.”</td><td data-label="Formato">Carrossel · 6 cards</td><td data-label="Objetivo">Utilidade e salvamentos</td><td data-label="Dor">Não sabe como se preparar para aproveitar a consulta</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -1637,17 +1650,17 @@
             <div class="grid grid-2">
               <div class="card">
                 <h3 style="margin-top:0">Experimento 1 · “Sua Caixinha”</h3>
-                <p>No modelo da “Caixinha da Mastologista”, pergunta real, resposta curta, rosto na câmera. No calendário do Mês 1, <strong>só o Post 1 (terça, 15/12) já nasce em formato Caixinha</strong>; nas terças seguintes, <strong>22/12, 29/12 e 05/01</strong>, a Caixinha entra <strong>quando o tema da semana coincidir</strong> com uma pergunta real vinda da caixinha de Stories, sem forçar o formato em tema que não pede pergunta-resposta. Os temas-âncora do experimento, mamas densas, segunda opinião, quimioterapia e o que levar para a consulta, já estão na grade do Mês 1, cada um no seu dia.</p>
-                <p style="margin-bottom:0"><strong>Métrica principal:</strong> compartilhamentos e comentários com dúvida. <strong>Decisão:</strong> repetir, ajustar ou cortar ao fim das 4 semanas. Marcado no <button type="button" class="xlink" data-goto="plano">cronograma</button>: estreia em 15/12 e entradas nas terças seguintes quando o tema coincidir.</p>
+                <p>No modelo da “Caixinha da Mastologista”, pergunta real, resposta curta, rosto na câmera. No calendário novo, <strong>o Post 1 do Mês 1 (terça, 15/12, “Recebi meu exame e veio alterado. E agora, doutora?”) já nasce em formato Caixinha</strong>; nos posts seguintes, a Caixinha entra <strong>quando a headline coincidir</strong> com uma pergunta real vinda da caixinha de Stories, sem forçar o formato em tema que não pede pergunta-resposta. Como toda headline já está na voz da paciente, a pergunta da caixinha e a headline falam a mesma língua.</p>
+                <p style="margin-bottom:0"><strong>Métrica principal:</strong> compartilhamentos e comentários com dúvida. <strong>Decisão:</strong> repetir, ajustar ou cortar ao fim das 4 semanas. Marcado no <button type="button" class="xlink" data-goto="plano">cronograma</button>: estreia em 15/12 e entradas seguintes quando a headline coincidir com pergunta real.</p>
               </div>
               <div class="card">
                 <h3 style="margin-top:0">Experimento 2 · “A resposta está no vídeo”</h3>
-                <p>Reels que entregam a resposta <strong>dentro do vídeo</strong>, em até 30 segundos: mamografia × ultrassom e BI-RADS 4, sem empurrar a resposta para a legenda.</p>
+                <p>Reels que entregam a resposta <strong>dentro do vídeo</strong>, em até 30 segundos, como “Sinto dor na mama todo mês. Isso pode ser câncer?” e “Eu tenho medo da mamografia porque ouvi dizer que dói”, sem empurrar a resposta para a legenda.</p>
                 <p style="margin-bottom:0"><strong>Métrica principal:</strong> retenção e compartilhamento. <strong>Decisão:</strong> repetir, ajustar ou cortar conforme a retenção.</p>
               </div>
               <div class="card">
                 <h3 style="margin-top:0">Experimento 3 · Carrossel-biblioteca “O que o seu laudo quer dizer”</h3>
-                <p>Carrossel de referência sobre <strong>BI-RADS 0–6</strong>, feito para ser consultado de novo, a biblioteca por tema que a pesquisa encontrou funcionando.</p>
+                <p>Carrosséis de 6 cards feitos para serem consultados de novo, como “Como eu sei se o resultado do meu exame é algo para me preocupar?” e “Recebi meu resultado, mas não sei ler.”: a biblioteca salva que a pesquisa encontrou funcionando, com o assunto técnico dentro do post.</p>
                 <p style="margin-bottom:0"><strong>Métrica principal:</strong> salvamentos e compartilhamentos. <strong>Decisão:</strong> repetir, ajustar ou cortar, carrossel-biblioteca se mede por salvamentos, não por curtidas.</p>
               </div>
               <div class="card">
@@ -1657,7 +1670,7 @@
               </div>
               <div class="card">
                 <h3 style="margin-top:0">Experimento 5 · “Como é a primeira consulta”</h3>
-                <p><strong>1 carrossel</strong> mostrando, passo a passo, como é a primeira consulta, para transformar curiosidade em decisão.</p>
+                <p>O carrossel de 24/12, “Nunca fui numa consulta dessas. O que vai acontecer comigo lá?”, mostrando, passo a passo, como é a primeira consulta, para transformar curiosidade em preparo, sem venda direta.</p>
                 <p style="margin-bottom:0"><strong>Métrica principal:</strong> toques no link nos 7 dias seguintes e DMs qualificadas. <strong>Decisão:</strong> repetir, ajustar ou cortar conforme os toques e as conversas geradas.</p>
               </div>
               <div class="card">
@@ -1705,7 +1718,7 @@
                 <span class="pf-lbl">Tamanho</span>
                 <button type="button" class="chip on" data-pf-size="todos">Todos</button>
                 <button type="button" class="chip" data-pf-size="grande">Grandes · 90 mil+</button>
-                <button type="button" class="chip" data-pf-size="medio">Médios · 10–90 mil</button>
+                <button type="button" class="chip" data-pf-size="medio">Médios · 10-90 mil</button>
                 <button type="button" class="chip" data-pf-size="pequeno">Pequenos · até 10 mil</button>
               </div>
               <div class="pf-row">
@@ -1736,7 +1749,7 @@
                   <p>A maior conta do nicho. Fé + ciência, falando direto para a câmera: menopausa e hormônios em mulheres pós-câncer e de alto risco, com reenquadramento de identidade, “Você não é o câncer”, “cuidar da dona da mama, não só da mama”.</p>
                   <h4>O que a pesquisa levantou</h4>
                   <p><strong>Formato predominante:</strong> Reels falando para a câmera, de reenquadramento, e bastidor sincero (“Consultas terminaram há 2 horas... mas não para mim, continuo estudando”). <strong>Frequência:</strong> volume altíssimo, 2.368 posts acumulados. <strong>Hook típico:</strong> reenquadramento de identidade, o mais emocional do nicho.</p>
-                  <div class="p-post"><p><strong>Post de destaque:</strong> Reel “Você não é o câncer” / “Mude o verbo”, <a href="https://www.instagram.com/reel/DGO_u8uK3in/" target="_blank" rel="noopener">ver o post ↗</a>. Data não registrada nesta pesquisa; os posts dela aparecem com 440–1.100 curtidas nos snapshots levantados.</p></div>
+                  <div class="p-post"><p><strong>Post de destaque:</strong> Reel “Você não é o câncer” / “Mude o verbo”, <a href="https://www.instagram.com/reel/DGO_u8uK3in/" target="_blank" rel="noopener">ver o post ↗</a>. Data não registrada nesta pesquisa; os posts dela aparecem com 440-1.100 curtidas nos snapshots levantados.</p></div>
                   <h4>O que aprendemos com ela</h4>
                   <p>O reenquadramento tira a mulher do lugar de diagnóstico e a devolve ao lugar de pessoa. Você já fez isso com a sua própria voz (“Você NÃO é a sua doença”, 24/02/2026), falta transformar em série, não em post isolado.</p>
                   <p class="copy-line"><strong>Copiar / adaptar:</strong> o reenquadramento como série recorrente e o bastidor sincero de estudo, sem paciente.</p>
@@ -1759,7 +1772,7 @@
                   <h4>Foco / diferencial</h4>
                   <p>A mais didática do nicho. Mastologista e ginecologista (Santa Cruz do Sul/RS): Reels curtos de pergunta-resposta, protocolo por idade e a repetição de “calma, não é câncer”.</p>
                   <h4>O que a pesquisa levantou</h4>
-                  <p><strong>Formato predominante:</strong> Reels curtos de pergunta-resposta, os 8 mais recentes são todos nesse formato. <strong>Frequência:</strong> alta e constante. <strong>Hook típico:</strong> a dúvida real da paciente. <strong>Desempenho:</strong> 26–62 curtidas nos 8 Reels recentes, baixo para o tamanho do perfil.</p>
+                  <p><strong>Formato predominante:</strong> Reels curtos de pergunta-resposta, os 8 mais recentes são todos nesse formato. <strong>Frequência:</strong> alta e constante. <strong>Hook típico:</strong> a dúvida real da paciente. <strong>Desempenho:</strong> 26-62 curtidas nos 8 Reels recentes, baixo para o tamanho do perfil.</p>
                   <div class="p-post"><p><strong>Post de destaque:</strong> “Qual exame realizar?”, Reel de 05/12/2026, 62 curtidas e 1 comentário (o melhor dos 8 recentes dela). <a href="https://www.instagram.com/reel/DgkPPrwInol/" target="_blank" rel="noopener">Ver o post ↗</a></p></div>
                   <h4>O que aprendemos com ela</h4>
                   <p>A pergunta certa não basta: nos Reels dela, a resposta fica na legenda (“leia 👇”), fora do vídeo, e a interação visível cai. A resposta precisa estar no vídeo; a legenda complementa, não substitui.</p>
@@ -1805,7 +1818,7 @@
                   <h4>Foco / diferencial</h4>
                   <p>Perfil adjacente: ginecologista/mastologista que migrou o posicionamento para menopausa, hormônios e rejuvenescimento íntimo, mantendo a base de saúde da mulher.</p>
                   <h4>O que a pesquisa levantou</h4>
-                  <p><strong>Formato predominante:</strong> Reels de menopausa e estética íntima. <strong>Desempenho:</strong> Reels recentes com 0–1 curtida no retorno do Instagram, alcance de perfil não é alcance de post. <strong>Hook típico:</strong> pergunta de curiosidade sobre o tema do momento.</p>
+                  <p><strong>Formato predominante:</strong> Reels de menopausa e estética íntima. <strong>Desempenho:</strong> Reels recentes com 0-1 curtida no retorno do Instagram, alcance de perfil não é alcance de post. <strong>Hook típico:</strong> pergunta de curiosidade sobre o tema do momento.</p>
                   <div class="p-post"><p><strong>Post de destaque (como contraponto):</strong> “Você já ouviu falar em ‘umbigo triste’?”, Reel de 27/11/2026, 0 curtidas e 0 comentários (valores retornados na pesquisa). <a href="https://www.instagram.com/reel/DgQY3cCxwR7/" target="_blank" rel="noopener">Ver o post ↗</a></p></div>
                   <h4>O que aprendemos com ela</h4>
                   <p>Quando o tema sai do interesse da audiência que segue o perfil, o post não distribui, mesmo com 45 mil seguidores. É um sinal de desalinhamento entre post e audiência, não de fracasso do tema “menopausa”.</p>
@@ -1832,7 +1845,7 @@
                   <div class="p-post"><p><strong>Post de destaque:</strong> “BI-RADS 4 não é diagnóstico”, Reel de 11/11/2026, 84 curtidas e 6 comentários (desempenho típico do perfil, ~1,1× a mediana de 78; o valor dele é de biblioteca). <a href="https://www.instagram.com/reel/DfmTzvBIThJ/" target="_blank" rel="noopener">Ver o post ↗</a></p></div>
                   <h4>O que aprendemos com ela</h4>
                   <p>Traduzir a categoria do laudo em conduta é conteúdo que se salva e se consulta de novo, não se mede por curtida. Ela fala de técnica com seriedade, sem sensacionalismo.</p>
-                  <p class="copy-line"><strong>Copiar / adaptar:</strong> a série “O que o seu laudo quer dizer”, BI-RADS 0 a 6, um por semana, em carrossel salvável.</p>
+                  <p class="copy-line"><strong>Copiar / adaptar:</strong> os carrosséis de laudo do calendário, como “Recebi meu resultado, mas não sei ler.”, em carrossel salvável de 6 cards, com o termo técnico explicado dentro do post.</p>
                   <p class="dont-line"><strong>Não copiar:</strong> fazer do bastidor cirúrgico de alta complexidade o eixo da autoridade, a sua se constrói na investigação e no acolhimento.</p>
                 </div>
               </details>
@@ -1851,7 +1864,7 @@
                   <h4>Foco / diferencial</h4>
                   <p>Institucional: a sociedade científica do nicho. Campanhas grandes têm alcance alto, a campanha com a CBF no Outubro Rosa teve 585 curtidas, mas a conta não sustenta conversa.</p>
                   <h4>O que a pesquisa levantou</h4>
-                  <p><strong>Formato predominante:</strong> posts institucionais e de campanha. <strong>Frequência:</strong> sem posts recentes no retorno da pesquisa (último em 07/10/2026). <strong>Hook típico:</strong> títulos acadêmicos e institucionais (“dose semanal de saúde”), com 15–16 curtidas.</p>
+                  <p><strong>Formato predominante:</strong> posts institucionais e de campanha. <strong>Frequência:</strong> sem posts recentes no retorno da pesquisa (último em 07/10/2026). <strong>Hook típico:</strong> títulos acadêmicos e institucionais (“dose semanal de saúde”), com 15-16 curtidas.</p>
                   <div class="p-post"><p><strong>Post de destaque:</strong> nenhum post individual com link foi levantado nesta rodada, o destaque é a campanha institucional com a CBF (585 curtidas).</p></div>
                   <h4>O que aprendemos com ela</h4>
                   <p>Instituição serve como fonte e respaldo, é citada nas bios de Karimi Amaral e Roberta Jales, não como modelo de voz.</p>
@@ -1872,7 +1885,7 @@
                 </summary>
                 <div class="p-body">
                   <h4>Foco / diferencial</h4>
-                  <p>História + missão + projeto social: o Projeto Reflorescer (reconstrução mamária para 16 mulheres no RN) como narrativa contínua. Mastologista e cirurgiã oncoplástica em Natal (RN), presidente da SBM-RN 2026–2028.</p>
+                  <p>História + missão + projeto social: o Projeto Reflorescer (reconstrução mamária para 16 mulheres no RN) como narrativa contínua. Mastologista e cirurgiã oncoplástica em Natal (RN), presidente da SBM-RN 2026-2028.</p>
                   <h4>O que a pesquisa levantou</h4>
                   <p><strong>Formato predominante:</strong> Reels de história e carrosséis de apresentação. <strong>Frequência:</strong> narrativa contínua em torno do projeto. <strong>Hook típico:</strong> história com tempo, dor e desfecho.</p>
                   <div class="p-post"><p><strong>Post de destaque:</strong> Reel da reconstrução após 16 anos de espera, 30/11/2026, 2.424 curtidas e 187 comentários, 4,5× a mediana do perfil e o maior engajamento absoluto desta pesquisa. <a href="https://www.instagram.com/reel/DgXTty3RGT3/" target="_blank" rel="noopener">Ver o post ↗</a> O carrossel de apresentação dela (11 slides) teve 550 curtidas e 150 comentários.</p></div>
@@ -1901,7 +1914,7 @@
                   <div class="p-post"><p><strong>Post de destaque:</strong> “Tenho 52 anos e mamas densas”, Reel de 04/12/2026, 87 curtidas e 5 comentários (busca pública); estrutura em 4 passos (o que é, risco, leitura do exame, conduta) e CTA de salvar e compartilhar. <a href="https://www.instagram.com/reel/DghmgQoB__H/" target="_blank" rel="noopener">Ver o post ↗</a></p></div>
                   <h4>O que aprendemos com ela</h4>
                   <p>Pergunta com idade e laudo é uma pessoa real, não um tema, e a série numerada vira hábito: a audiência volta e alimenta a pauta.</p>
-                  <p class="copy-line"><strong>Copiar / adaptar:</strong> o formato inteiro, é o modelo do Experimento 1 do plano, a série “Sua Caixinha”, que estreia em 15/12 e entra nas terças seguintes quando o tema coincidir.</p>
+                  <p class="copy-line"><strong>Copiar / adaptar:</strong> o formato inteiro, é o modelo do Experimento 1 do plano, a série “Sua Caixinha”, que estreia em 15/12 e entra nos posts seguintes quando a headline coincidir com pergunta real.</p>
                   <p class="dont-line"><strong>Não copiar:</strong> o nome da série dela, a sua nasce com identidade própria.</p>
                 </div>
               </details>
@@ -2128,7 +2141,7 @@
                   <h4>O que aprendemos com ele</h4>
                   <p>É o fato novo mais relevante do nicho em novembro de 2026, com implicação direta para a sua paciente 40+, e o exemplo de como tratar novidade sem sensacionalismo: “boa notícia, com cautela”.</p>
                   <p class="copy-line"><strong>Copiar / adaptar:</strong> o enquadramento, “o que mudou, e o que NÃO mudou para você”, em linguagem simples.</p>
-                  <p class="dont-line"><strong>Não copiar:</strong> publicar novidade clínica sem validação prévia, o seu post sobre MENOMEC só entra depois da sua validação clínica.</p>
+                  <p class="dont-line"><strong>Não copiar:</strong> publicar novidade clínica sem validação prévia, o seu post sobre MENOMEC, mês 3, ordem 7 do calendário, só entra depois da sua validação clínica.</p>
                 </div>
               </details>
               <details class="pcard" data-size="pequeno" data-tema="mastologia">
@@ -2191,7 +2204,7 @@
                   <p>Volume e caminho claro (Maringá/PR): 805 posts acumulados, o maior volume entre os perfis pequenos, e o percurso mamografia → ultrassom → ressonância explicado como sequência.</p>
                   <h4>O que a pesquisa levantou</h4>
                   <p><strong>Formato predominante:</strong> Reels de pergunta direta sobre o sintoma. <strong>Hook típico:</strong> “Sentiu um caroço na mama?”, a abertura-padrão do nicho. <strong>Desempenho:</strong> o melhor desempenho relativo recente dele foi um post de congresso (4,2× a mediana do perfil).</p>
-                  <div class="p-post"><p><strong>Post de destaque:</strong> Reel “Sentiu um caroço na mama?”, <a href="https://www.instagram.com/reel/DYPxDy1AMWt/" target="_blank" rel="noopener">ver o post ↗</a>. Data e métricas não levantadas nesta rodada; no post, ele cita que “80–90% não é grave” (número citado por ele, não verificado nesta pesquisa).</p></div>
+                  <div class="p-post"><p><strong>Post de destaque:</strong> Reel “Sentiu um caroço na mama?”, <a href="https://www.instagram.com/reel/DYPxDy1AMWt/" target="_blank" rel="noopener">ver o post ↗</a>. Data e métricas não levantadas nesta rodada; no post, ele cita que “80-90% não é grave” (número citado por ele, não verificado nesta pesquisa).</p></div>
                   <h4>O que aprendemos com ele</h4>
                   <p>Apresentar os exames como caminho em sequência responde à pergunta que decide a consulta: “qual exame eu faço?”.</p>
                   <p class="copy-line"><strong>Copiar / adaptar:</strong> o caminho de exames como sequência clara, um passo por vez, com o próximo passo sempre nomeado.</p>
@@ -2321,7 +2334,7 @@
                 <li>As <strong>13 pautas de PRÓXIMOS estavam atrasadas</strong>;</li>
                 <li>Ele fala quase só com quem <strong>já tem diagnóstico</strong>, e quase nada de descoberta para a paciente ideal do novo briefing: a <strong>mulher de 40+ com exame alterado</strong>, que ainda está tentando entender o que tem.</li>
               </ul>
-              <p style="margin-bottom:0">No lugar dele, entra um calendário novo: <strong>12 conteúdos por mês, 36 no total em 90 dias, 3 por semana, só de descoberta e investigação</strong>, mantendo <strong>2 a 3 pautas de autoridade (grupo A) por mês</strong>. As 9 pautas de pós-tratamento e recidiva (grupo B) ficam pausadas, fora da frente do ciclo, como detalhado abaixo.</p>
+              <p style="margin-bottom:0">No lugar dele, entra o calendário novo, aprovado e fechado: <strong>36 posts em 90 dias, 12 por mês, 3 por semana</strong>, sendo <strong>22 Reels selfie de até 30s e 14 carrosséis de 6 cards</strong>. Toda headline está <strong>na voz da paciente</strong>, dor ou curiosidade, simples e sem termo técnico por fora: o assunto técnico vive dentro do post. <strong>Nenhum tema se repete</strong> nos 36. O funil fecha em <strong>10 topo, 20 meio e 6 fundo</strong>, como detalhado abaixo.</p>
             </div>
 
             <h3>O que fica e o que muda</h3>
@@ -2342,9 +2355,10 @@
                 <h3>O que muda</h3>
                 <ul>
                   <li>O calendário antigo do Trello é <strong>arquivado</strong>, não é reordenado nem reaproveitado como base;</li>
-                  <li>Novo ritmo: <strong>12 conteúdos por mês, 3 por semana</strong> (terças, quintas e sábados, 18h–21h), 36 conteúdos nos 90 dias;</li>
-                  <li>Recorte único: <strong>só descoberta e investigação</strong>, com 2 a 3 pautas de autoridade (grupo A) por mês;</li>
-                  <li>Formato central: Reel selfie de até 30 segundos com roteiro detalhado, ou carrossel de 5 a 6 cards com pouco texto por card;</li>
+                  <li>Novo ritmo: <strong>12 conteúdos por mês, 3 por semana</strong> (terças, quintas e sábados, 18h-21h), 36 conteúdos nos 90 dias;</li>
+                  <li>Funil fechado: <strong>10 topo</strong> (descoberta), <strong>20 meio</strong> (aprofundamento) e <strong>6 fundo</strong> (preparo para a consulta, sem venda direta);</li>
+                  <li>Headline sempre <strong>na voz da paciente</strong>, dor ou curiosidade, sem termo técnico por fora, e <strong>nenhum tema repetido</strong> nos 36 posts;</li>
+                  <li>Divisão de formatos: <strong>22 Reels selfie de até 30s</strong> com roteiro detalhado e <strong>14 carrosséis de 6 cards</strong> com pouco texto por card;</li>
                   <li>CTA discreto, sem “Agende sua consulta” como CTA principal;</li>
                   <li>A métrica muda: sai o “produzido”, entra <strong>publicado + compartilhamentos + visitas ao perfil + toques no link</strong>, nenhum conteúdo é julgado por curtidas;</li>
                   <li>Google entra como frente ativa de captação.</li>
@@ -2352,43 +2366,57 @@
               </div>
             </div>
 
-            <h3>Grupo B: pausado, fora da frente dos 90 dias</h3>
-            <p>As 9 pautas de pós-tratamento e recidiva do calendário antigo <strong>não entram neste ciclo</strong>. São boas pautas de <strong>retenção</strong>, para quem já é paciente e já passou pelo tratamento, mas não captam a paciente do novo briefing: a mulher de 40+ que acabou de receber um exame alterado e ainda nem sabe se tem alguma coisa. Elas ficam registradas para um ciclo futuro, depois que a frente de descoberta estiver rodando:</p>
-            <p>
-              <span class="tag">Linfedema</span>
-              <span class="tag">Fisioterapia pós-operatória</span>
-              <span class="tag">Retomar o trabalho</span>
-              <span class="tag">Acompanhamento depois da cirurgia</span>
-              <span class="tag">Acompanhamento depois do tratamento</span>
-              <span class="tag">Risco de recidiva</span>
-              <span class="tag">Medo da recidiva</span>
-              <span class="tag">Menopausa e sexualidade depois do tratamento</span>
-              <span class="tag">O cuidado não termina com o tratamento</span>
-            </p>
+            <h3>A força do calendário novo: a headline fala como a paciente</h3>
+            <p>Você não precisa traduzir o seu conhecimento para a paciente depois: a tradução já nasce na headline. Cada um dos 36 posts abre com a dor ou a curiosidade dela, em palavras simples, e guarda o termo técnico para dentro do post, onde você explica com calma e com o próximo passo claro. É a porta de entrada que os seus dados pedem, e é também o que torna cada post fácil de salvar e de compartilhar com outra mulher.</p>
+            <div class="grid grid-3">
+              <div class="card stat"><div class="num">22</div><div class="lbl"><strong>Reels selfie de até 30s</strong> nos 90 dias: o formato da descoberta, do seu rosto respondendo à pergunta dela.</div></div>
+              <div class="card stat"><div class="num">14</div><div class="lbl"><strong>carrosséis de 6 cards</strong> nos 90 dias: a biblioteca salva que a paciente consulta de novo.</div></div>
+              <div class="card stat"><div class="num">36</div><div class="lbl"><strong>posts em 90 dias, 12 por mês</strong>, nenhum tema repetido: cada dúvida dela tem o seu post.</div></div>
+            </div>
 
-            <h3>A nova grade editorial mensal</h3>
-            <p>Cada mês tem 12 conteúdos, sempre no mesmo desenho: <strong>9 a 10 de descoberta e investigação</strong>, a frente que capta a paciente ideal, e <strong>2 a 3 de autoridade (grupo A)</strong>, as pautas técnicas reabertas do acervo que sustentam a credibilidade. Nada fora desse recorte entra na frente dos 90 dias.</p>
-            <div class="grid grid-2">
+            <h3>O funil: 10 topo, 20 meio, 6 fundo</h3>
+            <p>Cada mês tem 12 posts, sempre no mesmo desenho de funil. Você acompanha a paciente da descoberta ao preparo para a consulta, sem nunca transformar o post em venda direta.</p>
+            <div class="grid grid-3">
               <div class="card pillar">
-                <span class="p-num">Frente principal · 9 a 10 por mês</span>
-                <h3>Descoberta e investigação</h3>
-                <p>O caminho de quem recebeu um exame alterado e ainda não sabe o que tem: o que o laudo quer dizer, qual é o próximo passo, quando investigar mais, como é a primeira consulta, quando buscar segunda opinião. É o serviço que deve crescer, e o tema que mais compartilha no perfil hoje.</p>
-                <p class="ex"><span>Temas</span>Exame alterado · laudo e BI-RADS · sinais de investigação · primeira consulta · segunda opinião · teleconsulta</p>
+                <span class="p-num">Topo · 10 posts</span>
+                <h3>Descoberta</h3>
+                <p>Para quem ainda não conhece você: a dor ou a curiosidade que faz a mulher parar, assistir e compartilhar. É aqui que gente nova encontra o seu perfil.</p>
+                <p class="ex"><span>Exemplo</span>“Sinto dor na mama todo mês. Isso pode ser câncer?”</p>
               </div>
               <div class="card pillar">
-                <span class="p-num">Apoio · 2 a 3 por mês</span>
-                <h3>Autoridade: grupo A</h3>
-                <p>As pautas técnicas que posicionam você como referência: quando o exame pede ressonância ou PET-CT, por que o diagnóstico não termina no nome da doença e o que define a necessidade de quimioterapia. Entram como reaberturas pontuais, no meio da frente de descoberta, nunca como calendário próprio.</p>
-                <p class="ex"><span>Temas</span>Ressonância · PET-CT · diagnóstico completo · definição de quimioterapia</p>
+                <span class="p-num">Meio · 20 posts</span>
+                <h3>Aprofundamento</h3>
+                <p>Para quem já tem um exame, um laudo ou uma dúvida concreta: você explica o que aquilo quer dizer e qual é o próximo passo, com o assunto técnico dentro do post.</p>
+                <p class="ex"><span>Exemplo</span>“Veio escrito calcificação no meu resultado. O que é isso?”</p>
+              </div>
+              <div class="card pillar">
+                <span class="p-num">Fundo · 6 posts</span>
+                <h3>Preparo para a consulta</h3>
+                <p>Para quem está decidindo se consultar: você baixa a barreira, mostra como é a consulta e acolhe o medo, sem venda direta e sem empurrão para agendar.</p>
+                <p class="ex"><span>Exemplo</span>“Nunca fui numa consulta dessas. O que vai acontecer comigo lá?”</p>
               </div>
             </div>
 
+            <div class="callout">
+              <p class="big">Data comemorativa, aqui, traz pesquisa e dado. Nunca felicitação genérica.</p>
+              <ul style="margin-bottom:0">
+                <li><strong>31/12:</strong> dump de retrospectiva, “Meu 2026 em fotos: o ano em que escutei vocês”, a sua história com as pacientes no centro;</li>
+                <li><strong>04/02, Dia Mundial do Câncer:</strong> “Metade das mulheres descobre o câncer de mama tarde. Não precisava ser assim.” Cerca de <strong>51% dos diagnósticos no SUS</strong> acontecem nos estágios 3 e 4 (Panorama da Atenção ao Câncer de Mama 2026);</li>
+                <li><strong>06/02, Dia Nacional da Mamografia:</strong> “Quase metade das mulheres não faz a mamografia no prazo. Você está nessa metade?” A cobertura é de <strong>54,4% das mulheres de 50 a 69 anos</strong>;</li>
+                <li><strong>09/03, Dia da Mulher:</strong> “Você cuida de todo mundo, mas quando vai cuidar de você?” São <strong>21,3 horas semanais</strong> de casa e cuidado (IBGE) na vida dela.</li>
+              </ul>
+            </div>
+
             <div class="card" style="margin-top:16px">
-              <h3 style="margin-top:0">As regras da grade: todo mês, sem exceção</h3>
+              <h3 style="margin-top:0">As regras do calendário: todo mês, sem exceção</h3>
               <ul style="margin-bottom:0">
                 <li><strong>Cadência:</strong> 3 conteúdos por semana, <strong>terças, quintas e sábados, das 18h às 21h</strong>;</li>
                 <li><strong>Dias como rotina, não como exigência dos dados:</strong> dia da semana e horário de publicação não mostraram evidência confiável para recomendar mudança na análise do ano, então terças, quintas e sábados são a escolha de rotina que organiza a sua semana e a gravação em lote;</li>
-                <li><strong>Formato central:</strong> Reel selfie de até 30 segundos, com roteiro detalhado entregue antes da gravação; a alternativa é o carrossel de 5 a 6 cards, com pouco texto por card;</li>
+                <li><strong>Divisão de formatos:</strong> 22 Reels selfie de até 30s, com roteiro detalhado entregue antes da gravação, e 14 carrosséis de 6 cards, com pouco texto por card;</li>
+                <li><strong>Headline na voz da paciente:</strong> dor ou curiosidade, simples e sem termo técnico por fora; o assunto técnico vive dentro do post, e nenhum tema se repete nos 36;</li>
+                <li><strong>Funil:</strong> 10 topo (descoberta), 20 meio (aprofundamento) e 6 fundo (preparo para a consulta, sem venda direta);</li>
+                <li><strong>Datas:</strong> o Mês 1 já vem datado, de 15/12/2026 a 09/01/2027; os Meses 2 e 3 seguem em ordem, com as datas fechadas na revisão da semana anterior, exceto as datas fixas comemorativas (04/02, 06/02 e 09/03);</li>
+                <li><strong>Comemorativos com dado:</strong> 31/12, 04/02, 06/02 e 09/03 trazem pesquisa e número, nunca felicitação genérica;</li>
                 <li><strong>CTA discreto, só um destes três:</strong> “Procure avaliação”, “Leve essa dúvida para a consulta” ou “Compartilhe com alguém”, <strong>“Agende sua consulta” não é CTA principal</strong> em nenhum conteúdo do ciclo;</li>
                 <li><strong>Sua rotina:</strong> 1 hora por semana, com gravação em lote e aprovação em até 24 horas, pauta e copy nascem prontas, você não escreve nem revisa artigos;</li>
                 <li><strong>Como se mede:</strong> publicado + compartilhamentos + visitas ao perfil + toques no link. “Produzido” não é métrica, e nenhum conteúdo é julgado por curtidas. Nos experimentos, você compara com a mediana do ano: 4 compartilhamentos nos Reels e 2 nos carrosséis.</li>
@@ -2407,7 +2435,7 @@
                     <tbody>
                       <tr>
                         <td data-label="Objetivo"><span class="who">Melhorar o engajamento do Instagram</span><br /><span class="fol">A prioridade dos 90 dias</span></td>
-                        <td data-label="Ação"><strong>Reels selfie de até 30 segundos</strong>, com roteiro detalhado entregue antes da gravação, no modelo pergunta-resposta do benchmark; <strong>carrosséis de 5–6 cards com pouco texto</strong>, uma frase principal por card, sua foto na capa e no último card. Séries fixas da nova grade, descoberta e investigação, com 2 a 3 pautas de autoridade (grupo A) por mês, resposta pessoal aos comentários e Stories de rotina quase todos os dias.</td>
+                        <td data-label="Ação"><strong>Reels selfie de até 30 segundos</strong>, com roteiro detalhado entregue antes da gravação, no modelo pergunta-resposta do benchmark; <strong>14 carrosséis de 6 cards com pouco texto</strong>, uma frase principal por card, sua foto na capa e no último card, ao lado dos <strong>22 Reels selfie de até 30s</strong>. As 36 headlines estão na voz da paciente, no funil 10 topo, 20 meio e 6 fundo, com resposta pessoal aos comentários e Stories de rotina quase todos os dias.</td>
                         <td data-label="Mede-se por">Conteúdos <strong>publicados</strong> (não apenas produzidos), compartilhamentos e salvamentos sobem, a métrica principal, porque é o comportamento que os seus dados já mostraram (158 compartilhamentos em “A sua voz pode fazer parte...”). Nenhum conteúdo é julgado por curtidas.</td>
                       </tr>
                       <tr>
@@ -2422,8 +2450,8 @@
                       </tr>
                       <tr>
                         <td data-label="Objetivo"><span class="who">Fazer crescer a investigação de alterações da mama</span><br /><span class="fol">O serviço prioritário</span></td>
-                        <td data-label="Ação">A frente de <strong>descoberta e investigação</strong> vira série fixa, incluindo a biblioteca por exame e laudo (“O que o seu laudo quer dizer”), no modelo da @dradaniela.mastologista: BI-RADS, nódulo, mamografia, mama densa, biópsia. Tema técnico longo é dividido em mais de um conteúdo, nunca comprimido.</td>
-                        <td data-label="Mede-se por">Salvamentos das séries e perguntas de investigação chegando nos comentários e nas consultas.</td>
+                        <td data-label="Ação">O meio do funil, com <strong>20 posts de aprofundamento</strong>, responde às dúvidas de exame e laudo na voz dela: mama densa, calcificação, cisto, biópsia, resultado que ela não sabe ler. O termo técnico é explicado dentro do post, nunca na headline, e nenhum tema se repete nos 36.</td>
+                        <td data-label="Mede-se por">Salvamentos dos carrosséis e perguntas de investigação chegando nos comentários e nas consultas.</td>
                       </tr>
                     </tbody>
                   </table>
@@ -2433,23 +2461,23 @@
 
             <h3>As três fases</h3>
             <div class="phase">
-              <div class="when">Semanas 1–2<small>Fase 1 · Base</small></div>
+              <div class="when">Semanas 1-2<small>Fase 1 · Base</small></div>
               <div>
                 <h3>Arrumar a casa</h3>
                 <ul style="margin-bottom:0">
                   <li>Bio revisada (ver <button type="button" class="xlink" data-goto="proximos">Próximos passos</button>) e feed reorganizado no novo padrão visual;</li>
                   <li>Google Meu Negócio estruturado, com fotos reais, e rotina de avaliações desenhada;</li>
-                  <li>Calendário fixo mensal aprovado e modelos de carrossel definidos;</li>
-                  <li>Primeira gravação em lote: os Reels de abertura das séries.</li>
+                  <li>Calendário novo aprovado, com o Mês 1 datado de 15/12/2026 a 09/01/2027, e modelos de carrossel de 6 cards definidos;</li>
+                  <li>Primeira gravação em lote: os primeiros Reels do calendário, já com as headlines na voz da paciente.</li>
                 </ul>
               </div>
             </div>
             <div class="phase">
-              <div class="when">Semanas 3–8<small>Fase 2 · Séries fixas</small></div>
+              <div class="when">Semanas 3-8<small>Fase 2 · Calendário em ordem</small></div>
               <div>
                 <h3>Criar o hábito</h3>
                 <ul style="margin-bottom:0">
-                  <li>Séries fixas da nova grade, descoberta e investigação, com 2 a 3 pautas de autoridade (grupo A) por mês, sempre nos mesmos dias e formatos, falando com a mulher de 40+ com exame alterado, não com o público genérico;</li>
+                  <li>O calendário em ordem, sempre nos mesmos dias e formatos, falando com a mulher de 40+ com exame alterado, não com o público genérico: 10 topo, 20 meio e 6 fundo ao longo dos 90 dias;</li>
                   <li>Publicações 3 vezes por semana, <strong>terças, quintas e sábados, das 18h às 21h</strong>;</li>
                   <li>Stories espontâneos quase todos os dias;</li>
                   <li>Gravação em lote semanal: vários vídeos de uma vez, roteiros prontos;</li>
@@ -2458,11 +2486,11 @@
               </div>
             </div>
             <div class="phase">
-              <div class="when">Semanas 9–12<small>Fase 3 · Conversão e avaliação</small></div>
+              <div class="when">Semanas 9-12<small>Fase 3 · Conversão e avaliação</small></div>
               <div>
                 <h3>Medir e ajustar</h3>
                 <ul style="margin-bottom:0">
-                  <li>Reforçar os temas e formatos que mais salvaram e compartilharam;</li>
+                  <li>Nos Stories e nas respostas, reforçar os temas e formatos que mais salvaram e compartilharam, sem repetir tema no feed: o Mês 3 já está fechado, headline a headline;</li>
                   <li>Conteúdo de confiança intensificado: bastidores, histórias, perguntas reais;</li>
                   <li>Leitura completa das métricas e da origem dos agendamentos;</li>
                   <li>Decisão, com dados, do próximo ciclo de 90 dias.</li>
@@ -2506,94 +2534,97 @@
               </div>
             </details>
 
-            <h3>Mês 1 · 15/12/2026 a 14/01/2027: os 12 conteúdos, com data</h3>
-            <p>O primeiro mês já nasce fechado: 10 conteúdos de descoberta/investigação e 2 de autoridade (grupo A), nas terças, quintas e sábados, sempre das 18h às 21h. Stories espontâneos acompanham os dias de publicação, consultório, rotina e perguntas das seguidoras, que alimentam os próximos ciclos de pauta.</p>
+            <h3>Mês 1 · 15/12/2026 a 09/01/2027: os 12 posts, com data</h3>
+            <p>O primeiro mês já nasce datado e fechado: 8 Reels selfie de até 30s e 4 carrosséis de 6 cards, nas terças, quintas e sábados, sempre das 18h às 21h. Stories espontâneos acompanham os dias de publicação, consultório, rotina e perguntas das seguidoras, que alimentam os próximos ciclos de pauta.</p>
             <details class="exp" open>
-              <summary>Os 12 conteúdos do Mês 1 <span class="hint">15/12/2026 a 09/01/2027</span><span class="chev">▾</span></summary>
+              <summary>Os 12 posts do Mês 1 <span class="hint">15/12/2026 a 09/01/2027</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
                     <thead>
-                      <tr><th>#</th><th>Data</th><th>Tema</th><th>Formato</th><th>Pilar</th></tr>
+                      <tr><th>#</th><th>Data</th><th>Headline, na voz da paciente</th><th>Formato e funil</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="#">1</td><td data-label="Data"><span class="who">15/12</span><br /><span class="fol">terça-feira</span></td><td data-label="Tema">Seu exame veio alterado: o que acontece agora?</td><td data-label="Formato">Reel selfie · 30s, formato Caixinha (Experimento 1)</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">2</td><td data-label="Data"><span class="who">17/12</span><br /><span class="fol">quinta-feira</span></td><td data-label="Tema">Mamografia alterada não é diagnóstico</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">3</td><td data-label="Data"><span class="who">19/12</span><br /><span class="fol">sábado</span></td><td data-label="Tema">Mamas densas: o que muda no seu rastreamento <span class="fol">(tema emergente de 2026)</span></td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">4</td><td data-label="Data"><span class="who">22/12</span><br /><span class="fol">terça-feira</span></td><td data-label="Tema">Sinais que merecem investigação</td><td data-label="Formato">Carrossel · 5 cards</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">5</td><td data-label="Data"><span class="who">24/12</span><br /><span class="fol">quinta-feira</span></td><td data-label="Tema">Como é a primeira consulta de investigação</td><td data-label="Formato">Carrossel · 5 cards</td><td data-label="Pilar">Conversão suave</td></tr>
-                      <tr><td data-label="#">6</td><td data-label="Data"><span class="who">26/12</span><br /><span class="fol">sábado</span></td><td data-label="Tema">Segunda opinião: você saiu da consulta mais confusa do que entrou?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">7</td><td data-label="Data"><span class="who">29/12</span><br /><span class="fol">terça-feira</span></td><td data-label="Tema">Exame alterado: quando precisa de ressonância? <span class="fol">(reabertura de 13/11)</span></td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Autoridade · grupo A</td></tr>
-                      <tr><td data-label="#">8</td><td data-label="Data"><span class="who">31/12</span><br /><span class="fol">quinta-feira</span></td><td data-label="Tema">Toda mulher com câncer de mama precisa fazer quimioterapia?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">9</td><td data-label="Data"><span class="who">02/01</span><br /><span class="fol">sábado</span></td><td data-label="Tema">O que o seu laudo quer dizer: BI-RADS</td><td data-label="Formato">Carrossel · 5 cards</td><td data-label="Pilar">Biblioteca</td></tr>
-                      <tr><td data-label="#">10</td><td data-label="Data"><span class="who">05/01</span><br /><span class="fol">terça-feira</span></td><td data-label="Tema">Quando o PET-CT entra na investigação? <span class="fol">(reabertura de 16/11)</span></td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Autoridade · grupo A</td></tr>
-                      <tr><td data-label="#">11</td><td data-label="Data"><span class="who">07/01</span><br /><span class="fol">quinta-feira</span></td><td data-label="Tema">Dra., estou envergonhada porque passei por outro médico.</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">12</td><td data-label="Data"><span class="who">09/01</span><br /><span class="fol">sábado</span></td><td data-label="Tema">Teleconsulta para quem está fora de BH: como funciona a investigação à distância</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
+                      <tr><td data-label="#">1</td><td data-label="Data"><span class="who">15/12</span><br /><span class="fol">terça-feira</span></td><td data-label="Headline"><span class="cal-headline">“Recebi meu exame e veio alterado. E agora, doutora?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">2</td><td data-label="Data"><span class="who">17/12</span><br /><span class="fol">quinta-feira</span></td><td data-label="Headline"><span class="cal-headline">“Sinto dor na mama todo mês. Isso pode ser câncer?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="#">3</td><td data-label="Data"><span class="who">19/12</span><br /><span class="fol">sábado</span></td><td data-label="Headline"><span class="cal-headline">“No meu exame estava escrito que minha mama é densa. Preciso me preocupar?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">4</td><td data-label="Data"><span class="who">22/12</span><br /><span class="fol">terça-feira</span></td><td data-label="Headline"><span class="cal-headline">“Saiu um líquido do meu mamilo. Isso é normal?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">5</td><td data-label="Data"><span class="who">24/12</span><br /><span class="fol">quinta-feira</span></td><td data-label="Headline"><span class="cal-headline">“Nunca fui numa consulta dessas. O que vai acontecer comigo lá?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-fundo">Fundo</span></span></td></tr>
+                      <tr><td data-label="#">6</td><td data-label="Data"><span class="who">26/12</span><br /><span class="fol">sábado</span></td><td data-label="Headline"><span class="cal-headline">“Saí da consulta mais confusa do que entrei. Posso ouvir outra médica?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">7</td><td data-label="Data"><span class="who">29/12</span><br /><span class="fol">terça-feira</span></td><td data-label="Headline"><span class="cal-headline">“Veio escrito calcificação no meu resultado. O que é isso?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">8</td><td data-label="Data"><span class="who">31/12</span><br /><span class="fol">quinta-feira</span></td><td data-label="Headline"><span class="cal-headline">“Meu 2026 em fotos: o ano em que escutei vocês”</span> <span class="fol">(dump de retrospectiva)</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="#">9</td><td data-label="Data"><span class="who">02/01</span><br /><span class="fol">sábado</span></td><td data-label="Headline"><span class="cal-headline">“Como eu sei se o resultado do meu exame é algo para me preocupar?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">10</td><td data-label="Data"><span class="who">05/01</span><br /><span class="fol">terça-feira</span></td><td data-label="Headline"><span class="cal-headline">“Meu exame veio normal, mas continuo sentindo algo”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="#">11</td><td data-label="Data"><span class="who">07/01</span><br /><span class="fol">quinta-feira</span></td><td data-label="Headline"><span class="cal-headline">“Eu tenho medo da mamografia porque ouvi dizer que dói”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="#">12</td><td data-label="Data"><span class="who">09/01</span><br /><span class="fol">sábado</span></td><td data-label="Headline"><span class="cal-headline">“Moro longe. Dá para começar meu cuidado sem ir até aí?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-fundo">Fundo</span></span></td></tr>
                     </tbody>
                   </table>
                 </div>
-                <p style="margin:14px 22px 8px; color:var(--muted); font-size:.93rem"><strong>Período de feriados:</strong> as janelas de 22 a 25/12 e de 29/12 a 01/01 cobrem os posts de 22, 24, 29 e 31/12, e os de 26/12 e 02/01, logo em seguida. Todos são gravados em lote antes, na sessão de 17/12, com pauta e copy aprovadas antecipadamente, para o calendário não depender das semanas de Natal e Ano-Novo; as aprovações de sexta que cairiam em 25/12 e 01/01 também são antecipadas (ver o cronograma dia a dia, abaixo).</p>
-                <p style="margin:0 22px 8px; color:var(--muted); font-size:.93rem"><strong>Sua Caixinha (Experimento 1):</strong> estreia no Post 1, na terça 15/12. Nas terças 22/12, 29/12 e 05/01, o formato entra <strong>quando o tema coincidir</strong> com uma pergunta real da caixinha de Stories, ele não é forçado nos temas dessas datas (carrossel de sinais, ressonância e PET-CT), que seguem nos formatos marcados na grade.</p>
+                <p class="cal-note"><strong>31/12 é o dump de retrospectiva:</strong> “Meu 2026 em fotos: o ano em que escutei vocês”, a sua história com as pacientes, sem felicitação genérica de Ano-Novo.</p>
+                <p class="cal-note"><strong>Período de feriados:</strong> as janelas de 22 a 25/12 e de 29/12 a 01/01 cobrem os posts de 22, 24, 29 e 31/12, e os de 26/12 e 02/01, logo em seguida. Todos são gravados e produzidos em lote antes, na sessão de 17/12, com pauta e copy aprovadas antecipadamente, para o calendário não depender das semanas de Natal e Ano-Novo; as aprovações de sexta que cairiam em 25/12 e 01/01 também são antecipadas (ver o cronograma dia a dia, abaixo).</p>
+                <p class="cal-note"><strong>Sua Caixinha (Experimento 1):</strong> estreia no Post 1, na terça 15/12. Nos posts seguintes, o formato entra <strong>quando a headline coincidir</strong> com uma pergunta real da caixinha de Stories, sem forçar pergunta-resposta onde a headline pede outro caminho.</p>
               </div>
             </details>
 
-            <h3>Mês 2 · 15/01 a 14/02/2027: os 12 temas</h3>
-            <p>A cadência é a mesma, 3 por semana, terças, quintas e sábados, 18h–21h, e as datas exatas de cada tema são fechadas na revisão da semana anterior, na ordem abaixo. São 10 de descoberta/investigação e 2 de autoridade (grupo A), vindos das 15 ideias da <button type="button" class="xlink" data-goto="pesquisa">pesquisa de benchmarking</button> e dos territórios pouco explorados do nicho.</p>
+            <h3>Mês 2 · 15/01 a 14/02/2027: os 12 posts, em ordem</h3>
+            <p>A cadência é a mesma, 3 por semana, terças, quintas e sábados, 18h-21h, e as datas de cada post são fechadas na revisão da semana anterior, na ordem abaixo, exceto as datas fixas comemorativas de 04/02 e 06/02. São 7 Reels selfie de até 30s e 5 carrosséis de 6 cards.</p>
             <details class="exp" open>
-              <summary>Os 12 temas do Mês 2 <span class="hint">terças, quintas e sábados · 18h–21h</span><span class="chev">▾</span></summary>
+              <summary>Os 12 posts do Mês 2 <span class="hint">em ordem · terças, quintas e sábados · 18h-21h</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
                     <thead>
-                      <tr><th>#</th><th>Tema</th><th>Formato</th><th>Pilar</th></tr>
+                      <tr><th>Ordem</th><th>Headline, na voz da paciente</th><th>Formato e funil</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="#">1</td><td data-label="Tema">Por que o diagnóstico não termina no nome da doença?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Autoridade · grupo A</td></tr>
-                      <tr><td data-label="#">2</td><td data-label="Tema">O que define se uma paciente vai precisar de quimioterapia?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Autoridade · grupo A</td></tr>
-                      <tr><td data-label="#">3</td><td data-label="Tema">Caminho do laudo: do exame alterado ao próximo passo, sem se perder no meio</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">4</td><td data-label="Tema">São 2h da manhã e você está no Google</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">5</td><td data-label="Tema">Mamografia ou ultrassom: qual exame responde à sua dúvida?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">6</td><td data-label="Tema">O nome assusta: CDIS, cisto, fibroadenoma, o que cada um é</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Pilar">Biblioteca</td></tr>
-                      <tr><td data-label="#">7</td><td data-label="Tema">Eu sei, ninguém quer fazer biópsia</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">8</td><td data-label="Tema">O que levar para a consulta de investigação</td><td data-label="Formato">Carrossel · 5 cards</td><td data-label="Pilar">Conversão suave</td></tr>
-                      <tr><td data-label="#">9</td><td data-label="Tema">Tomossíntese, a mamografia 3D: o que ela enxerga a mais</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">10</td><td data-label="Tema">Medo da recidiva: quando o medo volta, o que fazer com ele</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">11</td><td data-label="Tema">Menopausa depois do câncer, o que diz o MENOMEC 2026 <span class="fol">(só vai ao ar com a sua validação clínica antes de publicar)</span></td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">12</td><td data-label="Tema">O que acontece com o seu exame depois que ele sai daqui?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
+                      <tr><td data-label="Ordem">1</td><td data-label="Headline"><span class="cal-headline">“Disseram que eu tenho um cisto. Preciso me preocupar?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">2</td><td data-label="Headline"><span class="cal-headline">“Minha mama ficou vermelha e quente. Pode ser só inflamação?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">3</td><td data-label="Headline"><span class="cal-headline">“Fiz os exames. Quanto tempo até saber o que está acontecendo?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">4</td><td data-label="Headline"><span class="cal-headline">“Doutora, eu tenho medo de fazer biópsia. Vai doer?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">5</td><td data-label="Headline"><span class="cal-headline">“Tomar anticoncepcional aumenta meu risco de câncer de mama?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">6</td><td data-label="Headline"><span class="cal-headline">“Meu exame deu alteração, mas não sinto nada. Preciso mesmo investigar?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">7</td><td data-label="Headline"><span class="cal-headline">“Posso levar um acompanhante na consulta?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-fundo">Fundo</span></span></td></tr>
+                      <tr><td data-label="Ordem">8</td><td data-label="Headline"><span class="cal-headline">“Disseram que é benigno, mas pediram para voltar em 6 meses. Por quê?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">9<br /><span class="fol">04/02 · data fixa</span></td><td data-label="Headline"><span class="cal-headline">“Metade das mulheres descobre o câncer de mama tarde. Não precisava ser assim.”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">10<br /><span class="fol">06/02 · data fixa</span></td><td data-label="Headline"><span class="cal-headline">“Quase metade das mulheres não faz a mamografia no prazo. Você está nessa metade?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">11</td><td data-label="Headline"><span class="cal-headline">“Depois de amamentar, minha mama mudou. Isso é normal?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">12</td><td data-label="Headline"><span class="cal-headline">“Estou grávida e senti um caroço na mama. Posso investigar?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
                     </tbody>
                   </table>
                 </div>
-                <p style="margin:14px 22px 8px; color:var(--muted); font-size:.93rem">Linfedema <strong>não</strong> entra no Mês 2 nem como “retenção se sobrar espaço”: ele segue pausado com o restante do grupo B, fora da frente dos 90 dias.</p>
+                <p class="cal-note"><strong>04/02, Dia Mundial do Câncer:</strong> cerca de <strong>51% dos diagnósticos no SUS</strong> acontecem nos estágios 3 e 4 (Panorama da Atenção ao Câncer de Mama 2026). O post traz o dado e o caminho para descobrir mais cedo, nunca uma felicitação genérica.</p>
+                <p class="cal-note"><strong>06/02, Dia Nacional da Mamografia:</strong> a cobertura é de <strong>54,4% das mulheres de 50 a 69 anos</strong>. A pergunta da headline coloca cada mulher diante do próprio prazo.</p>
               </div>
             </details>
 
-            <h3>Mês 3 · 15/02 a 15/03/2027: os 12 temas</h3>
-            <p>O último mês repete o que funcionou, com parte 2, novo ângulo ou as perguntas reais que os dois primeiros meses trouxeram, e fecha o ciclo com a avaliação. Mesma cadência: 3 por semana, terças, quintas e sábados, 18h–21h, com as datas fechadas na revisão da semana anterior.</p>
+            <h3>Mês 3 · 15/02 a 15/03/2027: os 12 posts, em ordem</h3>
+            <p>O último mês fecha o ciclo sem repetir nenhum tema dos dois primeiros: 7 Reels selfie de até 30s e 5 carrosséis de 6 cards, na mesma cadência de terças, quintas e sábados, 18h-21h, com as datas fechadas na revisão da semana anterior, exceto a data fixa de 09/03. O post final olha para trás e conta o que você mais ouviu das pacientes.</p>
             <details class="exp" open>
-              <summary>Os 12 temas do Mês 3 <span class="hint">terças, quintas e sábados · 18h–21h</span><span class="chev">▾</span></summary>
+              <summary>Os 12 posts do Mês 3 <span class="hint">em ordem · terças, quintas e sábados · 18h-21h</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
                     <thead>
-                      <tr><th>#</th><th>Tema</th><th>Formato</th><th>Pilar</th></tr>
+                      <tr><th>Ordem</th><th>Headline, na voz da paciente</th><th>Formato e funil</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="#">1</td><td data-label="Tema">Sua Caixinha, as perguntas que mais voltaram nos dois primeiros meses, respondidas</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta · série</td></tr>
-                      <tr><td data-label="#">2</td><td data-label="Tema">O que o seu laudo quer dizer, o termo que vocês mais pediram</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Pilar">Biblioteca · série</td></tr>
-                      <tr><td data-label="#">3</td><td data-label="Tema">Segunda opinião, parte 2: o que levar e o que perguntar</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">4</td><td data-label="Tema">Como é a primeira consulta de investigação, as dúvidas que ficaram</td><td data-label="Formato">Carrossel · 5 cards</td><td data-label="Pilar">Conversão suave</td></tr>
-                      <tr><td data-label="#">5</td><td data-label="Tema">Mamas densas, parte 2: os exames que complementam o rastreamento</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">6</td><td data-label="Tema">Sinais que merecem investigação, parte 2</td><td data-label="Formato">Carrossel · 5 cards</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">7</td><td data-label="Tema">BI-RADS 0 a 6: o mapa completo do seu laudo</td><td data-label="Formato">Carrossel · 6 cards</td><td data-label="Pilar">Biblioteca</td></tr>
-                      <tr><td data-label="#">8</td><td data-label="Tema">Tomossíntese: quando a mamografia 3D é indicada para você?</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">9</td><td data-label="Tema">Caminho do laudo, parte 2: da biópsia ao plano, passo a passo</td><td data-label="Formato">Carrossel · 5–6 cards</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">10</td><td data-label="Tema">Você não é a sua doença <span class="fol">(reenquadramento)</span></td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Descoberta</td></tr>
-                      <tr><td data-label="#">11</td><td data-label="Tema">Ressonância e PET-CT: as dúvidas que ficaram dos dois primeiros meses</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Autoridade · grupo A</td></tr>
-                      <tr><td data-label="#">12</td><td data-label="Tema">Avaliação do ciclo: o que aprendemos em 90 dias, e o que vem a seguir</td><td data-label="Formato">Reel selfie · 30s</td><td data-label="Pilar">Fechamento do ciclo</td></tr>
+                      <tr><td data-label="Ordem">1</td><td data-label="Headline"><span class="cal-headline">“Tenho silicone. Posso fazer mamografia?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">2</td><td data-label="Headline"><span class="cal-headline">“Meu mamilo ficou enrugado. Isso pode ser normal?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">3</td><td data-label="Headline"><span class="cal-headline">“Tenho câncer de mama. A quimioterapia vai diminuir minha libido?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">4</td><td data-label="Headline"><span class="cal-headline">“Pediram um exame mais detalhado. Devo me preocupar?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-fundo">Fundo</span></span></td></tr>
+                      <tr><td data-label="Ordem">5</td><td data-label="Headline"><span class="cal-headline">“Recebi um exame alterado e estou com medo de ter que gastar muito. Será que o SUS ajuda?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">6</td><td data-label="Headline"><span class="cal-headline">“Já tive câncer uma vez. Vivo com medo de voltar, isso é normal?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-fundo">Fundo</span></span></td></tr>
+                      <tr><td data-label="Ordem">7</td><td data-label="Headline"><span class="cal-headline">“Depois do tratamento, minha menopausa ficou mais difícil. Tem o que fazer?”</span> <span class="fol">(MENOMEC: só vai ao ar com a sua validação clínica)</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-fundo">Fundo</span></span></td></tr>
+                      <tr><td data-label="Ordem">8</td><td data-label="Headline"><span class="cal-headline">“Depois da biópsia, quanto tempo para ficar pronto?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">9</td><td data-label="Headline"><span class="cal-headline">“Recebi meu resultado, mas não sei ler.”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
+                      <tr><td data-label="Ordem">10<br /><span class="fol">09/03 · data fixa</span></td><td data-label="Headline"><span class="cal-headline">“Você cuida de todo mundo, mas quando vai cuidar de você?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">11</td><td data-label="Headline"><span class="cal-headline">“Minha mãe teve câncer de mama. Eu vou ter também?”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-carrossel">Carrossel</span><span class="cal-tag fun-topo">Topo</span></span></td></tr>
+                      <tr><td data-label="Ordem">12</td><td data-label="Headline"><span class="cal-headline">“Três meses respondendo vocês: o que eu mais ouvi”</span></td><td data-label="Formato e funil"><span class="cal-tags"><span class="cal-tag fmt-reel">Reel</span><span class="cal-tag fun-meio">Meio</span></span></td></tr>
                     </tbody>
                   </table>
                 </div>
-                <p style="margin:14px 22px 8px; color:var(--muted); font-size:.93rem">As séries que repetem no Mês 3 são as que os números aprovarem nos Meses 1 e 2, <strong>publicado + compartilhamentos + visitas ao perfil + toques no link</strong>, nunca curtidas. Se outra série performar melhor, ela ocupa o lugar: a regra é repetir o que funcionou, não o que estava previsto.</p>
+                <p class="cal-note"><strong>Ordem 7, o post do MENOMEC:</strong> “Depois do tratamento, minha menopausa ficou mais difícil. Tem o que fazer?” só vai ao ar <strong>com a sua validação clínica</strong> antes de publicar. Sem a sua validação, ele não entra.</p>
+                <p class="cal-note"><strong>09/03, Dia da Mulher:</strong> são <strong>21,3 horas semanais</strong> de casa e cuidado (IBGE) na vida dela. O post usa o dado para virar a pergunta para ela, nunca uma felicitação genérica.</p>
               </div>
             </details>
 
@@ -2603,12 +2634,12 @@
             </div>
 
             <h3>Cronograma dia a dia: 90 dias</h3>
-            <p>As três fases acima, agora no calendário: <strong>terça-feira, 15/12/2026, a segunda-feira, 15/03/2027</strong>. São <strong>3 conteúdos por semana, terças, quintas e sábados, das 18h às 21h</strong>, 12 por mês e 36 no ciclo. O Mês 1 está dia a dia, com data e responsável; nos Meses 2 e 3, a rotina semanal padrão se repete e as datas de cada tema são fechadas na revisão da semana anterior, na ordem da grade. Toque em cada bloco para abrir.</p>
+            <p>As três fases acima, agora no calendário: <strong>terça-feira, 15/12/2026, a segunda-feira, 15/03/2027</strong>. São <strong>3 conteúdos por semana, terças, quintas e sábados, das 18h às 21h</strong>, 12 por mês e 36 no ciclo. O Mês 1 está dia a dia, com data e responsável; nos Meses 2 e 3, a rotina semanal padrão se repete e as datas de cada post são fechadas na revisão da semana anterior, na ordem do calendário, exceto as datas fixas comemorativas de 04/02, 06/02 e 09/03. Toque em cada bloco para abrir.</p>
 
             <div class="callout">
               <p class="big">Três datas para guardar</p>
               <p><strong>Início, terça, 15/12/2026:</strong> Post 1 no ar e a Fase 1 (Base) em andamento.<br />
-              <strong>Dia 45, sexta, 29/01/2027:</strong> revisão do meio do ciclo, o que salvou, compartilhou e gerou conversa até aqui, e os ajustes das séries.<br />
+              <strong>Dia 45, sexta, 29/01/2027:</strong> revisão do meio do ciclo, o que salvou, compartilhou e gerou conversa até aqui, e os ajustes de Stories e respostas, sem repetir tema no feed.<br />
               <strong>Dia 90, segunda, 15/03/2027:</strong> revisão final do ciclo e decisão do próximo ciclo de 90 dias.</p>
             </div>
 
@@ -2623,11 +2654,11 @@
                     <tbody>
                       <tr><td data-label="Dia"><span class="who">Domingo</span></td><td data-label="Rotina">Stories espontâneos, bastidor, enquete ou caixinha</td><td data-label="Responsável">Você</td></tr>
                       <tr><td data-label="Dia"><span class="who">Segunda</span></td><td data-label="Rotina">Ajustes finais e agendamento dos 3 posts da semana</td><td data-label="Responsável">Maria/estratégia</td></tr>
-                      <tr><td data-label="Dia"><span class="who">Terça · 18h–21h</span></td><td data-label="Rotina">Publicação do 1º conteúdo da semana</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Dia"><span class="who">Terça · 18h-21h</span></td><td data-label="Rotina">Publicação do 1º conteúdo da semana</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Dia"><span class="who">Quarta</span></td><td data-label="Rotina">Stories de resposta e bastidor; responder comentários e DMs</td><td data-label="Responsável">Você · secretária/atendimento</td></tr>
-                      <tr><td data-label="Dia"><span class="who">Quinta · 18h–21h</span></td><td data-label="Rotina">Publicação do 2º conteúdo da semana. No mesmo dia, gravação em lote da semana seguinte, dentro da sua 1 hora semanal</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
+                      <tr><td data-label="Dia"><span class="who">Quinta · 18h-21h</span></td><td data-label="Rotina">Publicação do 2º conteúdo da semana. No mesmo dia, gravação em lote da semana seguinte, dentro da sua 1 hora semanal</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
                       <tr><td data-label="Dia"><span class="who">Sexta</span></td><td data-label="Rotina">Envio da pauta + copy para a sua aprovação, retorno em até 24h</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
-                      <tr><td data-label="Dia"><span class="who">Sábado · 18h–21h</span></td><td data-label="Rotina">Publicação do 3º conteúdo da semana</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Dia"><span class="who">Sábado · 18h-21h</span></td><td data-label="Rotina">Publicação do 3º conteúdo da semana</td><td data-label="Responsável">Maria/estratégia</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -2641,7 +2672,7 @@
             </div>
 
             <details class="exp" open>
-              <summary>Semana 1 · 15/12 a 21/12/2026 · Fase 1: Base <span class="hint">Posts 1–3 · ter 15/12, qui 17/12, sáb 19/12</span><span class="chev">▾</span></summary>
+              <summary>Semana 1 · 15/12 a 21/12/2026 · Fase 1: Base <span class="hint">Posts 1-3 · ter 15/12, qui 17/12, sáb 19/12</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
@@ -2649,11 +2680,11 @@
                       <tr><th>Data</th><th>Dia da semana</th><th>Ação</th><th>Responsável</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="Data"><span class="who">15/12/2026</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 1: “Seu exame veio alterado: o que acontece agora?”</strong> · Descoberta · Reel selfie · 30s · <strong>estreia da série “Sua Caixinha”</strong> (Experimento 1) · publicação às <strong>18h–21h</strong>. No mesmo dia, entram no ar a <strong>bio revisada</strong> e o <strong>feed reorganizado</strong> no novo padrão visual.</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">15/12/2026</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 1: “Recebi meu exame e veio alterado. E agora, doutora?”</strong> · Meio · Reel selfie · até 30s · <strong>estreia da série “Sua Caixinha”</strong> (Experimento 1) · publicação às <strong>18h-21h</strong>. No mesmo dia, entram no ar a <strong>bio revisada</strong> e o <strong>feed reorganizado</strong> no novo padrão visual.</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">16/12/2026</td><td data-label="Dia da semana">Quarta-feira</td><td data-label="Ação">Stories de resposta e bastidor sobre o post de abertura; responder comentários e DMs</td><td data-label="Responsável">Você · secretária/atendimento</td></tr>
-                      <tr><td data-label="Data"><span class="who">17/12/2026</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 2: “Mamografia alterada não é diagnóstico”</strong> · Descoberta · Reel selfie · 30s · <strong>18h–21h</strong>. No mesmo dia, <strong>gravação em lote</strong> dos próximos Reels, dentro da 1 hora semanal, já incluindo os conteúdos do período de festas</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
+                      <tr><td data-label="Data"><span class="who">17/12/2026</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 2: “Sinto dor na mama todo mês. Isso pode ser câncer?”</strong> · Topo · Reel selfie · até 30s · <strong>18h-21h</strong>. No mesmo dia, <strong>gravação em lote</strong> dos próximos Reels, dentro da 1 hora semanal, já incluindo os conteúdos do período de festas</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
                       <tr><td data-label="Data">18/12/2026</td><td data-label="Dia da semana">Sexta-feira</td><td data-label="Ação">Envio da pauta + copy dos próximos conteúdos para aprovação, retorno em até 24h</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
-                      <tr><td data-label="Data"><span class="who">19/12/2026</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 3: “Mamas densas: o que muda no seu rastreamento”</strong> · Descoberta · Reel selfie · 30s · <strong>18h–21h</strong></td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">19/12/2026</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 3: “No meu exame estava escrito que minha mama é densa. Preciso me preocupar?”</strong> · Meio · Reel selfie · até 30s · <strong>18h-21h</strong></td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">20/12/2026</td><td data-label="Dia da semana">Domingo</td><td data-label="Ação">Stories espontâneos, bastidor, enquete ou caixinha</td><td data-label="Responsável">Você</td></tr>
                       <tr><td data-label="Data">21/12/2026</td><td data-label="Dia da semana">Segunda-feira</td><td data-label="Ação">Ajustes finais e agendamento dos posts da semana seguinte</td><td data-label="Responsável">Maria/estratégia</td></tr>
                     </tbody>
@@ -2663,7 +2694,7 @@
             </details>
 
             <details class="exp">
-              <summary>Semana 2 · 22/12 a 28/12/2026 · Fase 1: Base <span class="hint">Posts 4–6 · ter 22/12, qui 24/12, sáb 26/12</span><span class="chev">▾</span></summary>
+              <summary>Semana 2 · 22/12 a 28/12/2026 · Fase 1: Base <span class="hint">Posts 4-6 · ter 22/12, qui 24/12, sáb 26/12</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
@@ -2671,13 +2702,13 @@
                       <tr><th>Data</th><th>Dia da semana</th><th>Ação</th><th>Responsável</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="Data"><span class="who">22/12/2026</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 4: “Sinais que merecem investigação”</strong> · Descoberta · Carrossel · 5 cards · publicação às <strong>18h–21h</strong>. Conteúdo de <strong>período de feriados</strong> (22–25/12): produzido e aprovado antecipadamente, no lote de 17/12</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">22/12/2026</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 4: “Saiu um líquido do meu mamilo. Isso é normal?”</strong> · Meio · Carrossel · 6 cards · publicação às <strong>18h-21h</strong>. Conteúdo de <strong>período de feriados</strong> (22-25/12): produzido e aprovado antecipadamente, no lote de 17/12</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">23/12/2026</td><td data-label="Dia da semana">Quarta-feira</td><td data-label="Ação"><strong>Google Meu Negócio estruturado, com fotos reais</strong> do consultório. Stories de resposta e bastidor; responder comentários e DMs</td><td data-label="Responsável">Maria/estratégia · Você · secretária/atendimento</td></tr>
-                      <tr><td data-label="Data"><span class="who">24/12/2026</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 5: “Como é a primeira consulta de investigação”</strong> · Conversão suave · Carrossel · 5 cards · <strong>18h–21h</strong>. Conteúdo de <strong>período de festas</strong>: produzido e aprovado antecipadamente, no lote. <strong>Modelos de carrossel definidos</strong> e viram padrão</td><td data-label="Responsável">Maria/estratégia</td></tr>
-                      <tr><td data-label="Data">25/12/2026</td><td data-label="Dia da semana">Sexta-feira</td><td data-label="Ação"><strong>Calendário fixo mensal aprovado</strong>. Envio da pauta + copy dos próximos conteúdos para aprovação, retorno em até 24h. <strong>Dia de Natal, feriado:</strong> neste período de feriados, envio e aprovação são antecipados (conteúdos gravados no lote de 17/12), ver a nota sobre os feriados no início do cronograma</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
-                      <tr><td data-label="Data"><span class="who">26/12/2026</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 6: “Segunda opinião: você saiu da consulta mais confusa do que entrou?”</strong> · Descoberta · Reel selfie · 30s · <strong>18h–21h</strong></td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">24/12/2026</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 5: “Nunca fui numa consulta dessas. O que vai acontecer comigo lá?”</strong> · Fundo · Carrossel · 6 cards · <strong>18h-21h</strong>. Conteúdo de <strong>período de festas</strong>: produzido e aprovado antecipadamente, no lote. <strong>Modelos de carrossel definidos</strong> e viram padrão</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data">25/12/2026</td><td data-label="Dia da semana">Sexta-feira</td><td data-label="Ação"><strong>Calendário novo aprovado e fechado</strong>, com os 36 posts em ordem. Envio da pauta + copy dos próximos conteúdos para aprovação, retorno em até 24h. <strong>Dia de Natal, feriado:</strong> neste período de feriados, envio e aprovação são antecipados (conteúdos gravados no lote de 17/12), ver a nota sobre os feriados no início do cronograma</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
+                      <tr><td data-label="Data"><span class="who">26/12/2026</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 6: “Saí da consulta mais confusa do que entrei. Posso ouvir outra médica?”</strong> · Meio · Reel selfie · até 30s · <strong>18h-21h</strong></td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">27/12/2026</td><td data-label="Dia da semana">Domingo</td><td data-label="Ação">Stories espontâneos, bastidor, enquete ou caixinha</td><td data-label="Responsável">Você</td></tr>
-                      <tr><td data-label="Data">28/12/2026</td><td data-label="Dia da semana">Segunda-feira</td><td data-label="Ação"><strong>Rotina de avaliações desenhada:</strong> pedido de avaliação no Google ao fim de cada consulta. Ajustes finais e agendamento dos posts da semana seguinte. <strong>Fecha a Fase 1:</strong> casa arrumada, séries prontas para começar</td><td data-label="Responsável">Maria/estratégia · secretária/atendimento</td></tr>
+                      <tr><td data-label="Data">28/12/2026</td><td data-label="Dia da semana">Segunda-feira</td><td data-label="Ação"><strong>Rotina de avaliações desenhada:</strong> pedido de avaliação no Google ao fim de cada consulta. Ajustes finais e agendamento dos posts da semana seguinte. <strong>Fecha a Fase 1:</strong> casa arrumada, calendário pronto para seguir em ordem</td><td data-label="Responsável">Maria/estratégia · secretária/atendimento</td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -2685,7 +2716,7 @@
             </details>
 
             <details class="exp">
-              <summary>Semana 3 · 29/12/2026 a 04/01/2027 · Fase 2: Séries fixas <span class="hint">Posts 7–9 · ter 29/12, qui 31/12, sáb 02/01</span><span class="chev">▾</span></summary>
+              <summary>Semana 3 · 29/12/2026 a 04/01/2027 · Fase 2: Séries fixas <span class="hint">Posts 7-9 · ter 29/12, qui 31/12, sáb 02/01</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
@@ -2693,11 +2724,11 @@
                       <tr><th>Data</th><th>Dia da semana</th><th>Ação</th><th>Responsável</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="Data"><span class="who">29/12/2026</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 7: “Exame alterado: quando precisa de ressonância?”</strong> · Autoridade (grupo A, reabertura de 13/11) · Reel selfie · 30s · publicação às <strong>18h–21h</strong>. Conteúdo de <strong>período de feriados</strong> (29/12–01/01): gravado em lote antes, na sessão de 17/12, com aprovação antecipada. Começam as <strong>séries fixas</strong> da nova grade, sempre nos mesmos dias e formatos</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">29/12/2026</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 7: “Veio escrito calcificação no meu resultado. O que é isso?”</strong> · Meio · Reel selfie · até 30s · publicação às <strong>18h-21h</strong>. Conteúdo de <strong>período de feriados</strong> (29/12-01/01): gravado em lote antes, na sessão de 17/12, com aprovação antecipada. Segue o calendário novo, sempre nos mesmos dias e formatos</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">30/12/2026</td><td data-label="Dia da semana">Quarta-feira</td><td data-label="Ação">Stories de resposta e bastidor; responder comentários e DMs</td><td data-label="Responsável">Você · secretária/atendimento</td></tr>
-                      <tr><td data-label="Data"><span class="who">31/12/2026</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 8: “Toda mulher com câncer de mama precisa fazer quimioterapia?”</strong> · Descoberta · Reel selfie · 30s · <strong>18h–21h</strong>. Conteúdo de <strong>período de festas</strong>: gravado em lote antes, com aprovação antecipada</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">31/12/2026</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 8: “Meu 2026 em fotos: o ano em que escutei vocês”</strong> · Topo · Carrossel · 6 cards, dump de retrospectiva · <strong>18h-21h</strong>. Conteúdo de <strong>período de festas</strong>: gravado em lote antes, com aprovação antecipada</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">01/01/2027</td><td data-label="Dia da semana">Sexta-feira</td><td data-label="Ação">Envio da pauta + copy dos próximos conteúdos para aprovação, retorno em até 24h. <strong>Dia de Ano-Novo, feriado:</strong> neste período de feriados, envio e aprovação são antecipados (conteúdos gravados no lote de 17/12), ver a nota sobre os feriados no início do cronograma</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
-                      <tr><td data-label="Data"><span class="who">02/01/2027</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 9: “O que o seu laudo quer dizer: BI-RADS”</strong> · Biblioteca · Carrossel · 5 cards · <strong>18h–21h</strong>. Abre a série <strong>“O que o seu laudo quer dizer”</strong> (carrossel-biblioteca), que se mede por salvamentos e compartilhamentos, nunca por curtidas. Conteúdo de <strong>período de festas</strong>: produzido e aprovado antecipadamente</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">02/01/2027</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 9: “Como eu sei se o resultado do meu exame é algo para me preocupar?”</strong> · Meio · Carrossel · 6 cards · <strong>18h-21h</strong>. É carrossel-biblioteca, feito para ser salvo e consultado de novo, e se mede por salvamentos e compartilhamentos, nunca por curtidas. Conteúdo de <strong>período de festas</strong>: produzido e aprovado antecipadamente</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">03/01/2027</td><td data-label="Dia da semana">Domingo</td><td data-label="Ação">Stories espontâneos, bastidor, enquete ou caixinha</td><td data-label="Responsável">Você</td></tr>
                       <tr><td data-label="Data">04/01/2027</td><td data-label="Dia da semana">Segunda-feira</td><td data-label="Ação">Ajustes finais e agendamento dos posts da semana seguinte</td><td data-label="Responsável">Maria/estratégia</td></tr>
                     </tbody>
@@ -2707,7 +2738,7 @@
             </details>
 
             <details class="exp">
-              <summary>Semana 4 · 05/01 a 11/01/2027 · Fase 2: Séries fixas <span class="hint">Posts 10–12 · fecha o Mês 1</span><span class="chev">▾</span></summary>
+              <summary>Semana 4 · 05/01 a 11/01/2027 · Fase 2: Séries fixas <span class="hint">Posts 10-12 · fecha o Mês 1</span><span class="chev">▾</span></summary>
               <div class="exp-body" style="padding-left:0; padding-right:0; padding-bottom:6px">
                 <div class="table-wrap">
                   <table>
@@ -2715,11 +2746,11 @@
                       <tr><th>Data</th><th>Dia da semana</th><th>Ação</th><th>Responsável</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="Data"><span class="who">05/01/2027</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 10: “Quando o PET-CT entra na investigação?”</strong> · Autoridade (grupo A, reabertura de 16/11) · Reel selfie · 30s · publicação às <strong>18h–21h</strong></td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">05/01/2027</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post 10: “Meu exame veio normal, mas continuo sentindo algo”</strong> · Meio · Reel selfie · até 30s · publicação às <strong>18h-21h</strong></td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">06/01/2027</td><td data-label="Dia da semana">Quarta-feira</td><td data-label="Ação">Stories de resposta e bastidor; responder comentários e DMs</td><td data-label="Responsável">Você · secretária/atendimento</td></tr>
-                      <tr><td data-label="Data"><span class="who">07/01/2027</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 11: “Dra., estou envergonhada porque passei por outro médico.”</strong> · Descoberta · Reel selfie · 30s · <strong>18h–21h</strong>. No mesmo dia, <strong>gravação em lote</strong> da semana seguinte, dentro da 1 hora semanal</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
+                      <tr><td data-label="Data"><span class="who">07/01/2027</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post 11: “Eu tenho medo da mamografia porque ouvi dizer que dói”</strong> · Topo · Reel selfie · até 30s · <strong>18h-21h</strong>. No mesmo dia, <strong>gravação em lote</strong> da semana seguinte, dentro da 1 hora semanal</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
                       <tr><td data-label="Data">08/01/2027</td><td data-label="Dia da semana">Sexta-feira</td><td data-label="Ação">Envio da pauta + copy dos primeiros conteúdos do Mês 2 para aprovação, retorno em até 24h</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
-                      <tr><td data-label="Data"><span class="who">09/01/2027</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 12: “Teleconsulta para quem está fora de BH: como funciona a investigação à distância”</strong> · Descoberta · Reel selfie · 30s · <strong>18h–21h</strong>. <strong>Fecha o Mês 1:</strong> 12 conteúdos publicados</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">09/01/2027</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Post 12: “Moro longe. Dá para começar meu cuidado sem ir até aí?”</strong> · Fundo · Reel selfie · até 30s · <strong>18h-21h</strong>. <strong>Fecha o Mês 1:</strong> 12 conteúdos publicados</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">10/01/2027</td><td data-label="Dia da semana">Domingo</td><td data-label="Ação">Stories espontâneos, bastidor, enquete ou caixinha</td><td data-label="Responsável">Você</td></tr>
                       <tr><td data-label="Data">11/01/2027</td><td data-label="Dia da semana">Segunda-feira</td><td data-label="Ação">Ajustes finais e agendamento da semana seguinte. <strong>Primeira leitura do Mês 1:</strong> publicado + compartilhamentos + visitas ao perfil + toques no link de cada conteúdo, a base para fechar as datas do Mês 2</td><td data-label="Responsável">Maria/estratégia</td></tr>
                     </tbody>
@@ -2731,12 +2762,12 @@
             <details class="exp">
               <summary>Mês 2 · 15/01 a 14/02/2027 · Fase 2: Séries fixas <span class="hint">12 conteúdos · 3 por semana · Dia 45 em 29/01</span><span class="chev">▾</span></summary>
               <div class="exp-body">
-                <p style="margin-top:6px">A rotina semanal padrão se repete sem mudança: posts às <strong>terças, quintas e sábados, 18h–21h</strong>, na ordem dos 12 temas do Mês 2 (grade acima); domingo de Stories espontâneos, segunda de ajustes e agendamento, quarta de Stories de resposta e comentários/DMs, quinta com gravação em lote dentro da 1 hora semanal e sexta de pauta + copy com retorno em 24 horas. As datas exatas de cada tema são fechadas na revisão da semana anterior.</p>
+                <p style="margin-top:6px">A rotina semanal padrão se repete sem mudança: posts às <strong>terças, quintas e sábados, 18h-21h</strong>, na ordem dos 12 posts do Mês 2 (calendário acima); domingo de Stories espontâneos, segunda de ajustes e agendamento, quarta de Stories de resposta e comentários/DMs, quinta com gravação em lote dentro da 1 hora semanal e sexta de pauta + copy com retorno em 24 horas. As datas de cada post são fechadas na revisão da semana anterior, exceto as datas fixas: <strong>04/02</strong>, Dia Mundial do Câncer, “Metade das mulheres descobre o câncer de mama tarde. Não precisava ser assim.”, com cerca de 51% dos diagnósticos no SUS nos estágios 3 e 4 (Panorama da Atenção ao Câncer de Mama 2026); e <strong>06/02</strong>, Dia Nacional da Mamografia, “Quase metade das mulheres não faz a mamografia no prazo. Você está nessa metade?”, com cobertura de 54,4% das mulheres de 50 a 69 anos.</p>
                 <ul style="margin-bottom:0">
                   <li><strong>18/01/2027 (segunda):</strong> Doctoralia otimizada no ar, no mesmo posicionamento, é por lá que a teleconsulta acontece;</li>
                   <li><strong>25/01/2027 (segunda):</strong> primeiras avaliações chegando no Google, responder a todas;</li>
-                  <li><strong>29/01/2027 (sexta): Dia 45, revisão do meio do ciclo:</strong> leitura de publicado + compartilhamentos + visitas ao perfil + toques no link e da origem dos agendamentos até aqui; ajustes das séries e fechamento das datas do restante do Mês 2 e do Mês 3;</li>
-                  <li><strong>08/02/2027 (segunda): fecha a Fase 2</strong>, o hábito das séries está criado; a Fase 3 começa na semana seguinte.</li>
+                  <li><strong>29/01/2027 (sexta): Dia 45, revisão do meio do ciclo:</strong> leitura de publicado + compartilhamentos + visitas ao perfil + toques no link e da origem dos agendamentos até aqui; ajustes de Stories e respostas a partir do que funcionou, sem repetir tema no feed, e fechamento das datas do restante do Mês 2 e do Mês 3;</li>
+                  <li><strong>08/02/2027 (segunda): fecha a Fase 2</strong>, o hábito do calendário está criado; a Fase 3 começa na semana seguinte.</li>
                 </ul>
               </div>
             </details>
@@ -2744,9 +2775,11 @@
             <details class="exp">
               <summary>Mês 3 · 15/02 a 15/03/2027 · Fase 3: Conversão e avaliação <span class="hint">12 conteúdos · 3 por semana · Dia 90 em 15/03</span><span class="chev">▾</span></summary>
               <div class="exp-body">
-                <p style="margin-top:6px">Mesma rotina semanal padrão, com os 12 temas do Mês 3 (grade acima) às <strong>terças, quintas e sábados, 18h–21h</strong>. A Fase 3 soma duas ênfases à rotina:</p>
+                <p style="margin-top:6px">Mesma rotina semanal padrão, com os 12 posts do Mês 3 (calendário acima) às <strong>terças, quintas e sábados, 18h-21h</strong>, datas fechadas na revisão da semana anterior, exceto a data fixa de 09/03. A Fase 3 soma duas ênfases à rotina:</p>
                 <ul>
-                  <li><strong>Reforço do que funcionou:</strong> as séries e os temas com mais compartilhamentos, salvamentos, visitas ao perfil e toques no link dos Meses 1 e 2 ganham as partes 2 e os novos ângulos do Mês 3;</li>
+                  <li><strong>Reforço do que funcionou, sem repetir tema:</strong> o que mais compartilhou, salvou, gerou visita ao perfil e toque no link nos Meses 1 e 2 ganha reforço nos Stories e nas respostas, porque o Mês 3 já está fechado, headline a headline, nenhum tema repetido;</li>
+                  <li><strong>Ordem 7, o post do MENOMEC:</strong> “Depois do tratamento, minha menopausa ficou mais difícil. Tem o que fazer?” só vai ao ar com a sua validação clínica antes de publicar;</li>
+                  <li><strong>09/03, Dia da Mulher, data fixa:</strong> “Você cuida de todo mundo, mas quando vai cuidar de você?”, com as 21,3 horas semanais de casa e cuidado (IBGE) como dado do post;</li>
                   <li><strong>Confiança intensificada:</strong> Stories de resposta e bastidor com histórias e perguntas reais, às quartas e ao longo da semana;</li>
                   <li><strong>Leitura contínua:</strong> toda segunda, além dos ajustes e do agendamento, a leitura rápida da semana anterior, publicado + compartilhamentos + visitas ao perfil + toques no link, alimenta a compilação final do ciclo.</li>
                 </ul>
@@ -2762,11 +2795,11 @@
                       <tr><th>Data</th><th>Dia da semana</th><th>Ação</th><th>Responsável</th></tr>
                     </thead>
                     <tbody>
-                      <tr><td data-label="Data"><span class="who">09/03/2027</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação">Post do Mês 3 às <strong>18h–21h</strong>, na cadência normal. Em paralelo, <strong>revisão completa do ciclo:</strong> compilação das métricas dos 90 dias, das avaliações do Google e da origem de cada agendamento</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">09/03/2027</span></td><td data-label="Dia da semana">Terça-feira</td><td data-label="Ação"><strong>Post do Mês 3, ordem 10, data fixa de 09/03, Dia da Mulher: “Você cuida de todo mundo, mas quando vai cuidar de você?”</strong> · Topo · Carrossel · 6 cards · <strong>18h-21h</strong>, com o dado do IBGE, 21,3 horas semanais de casa e cuidado. Em paralelo, <strong>revisão completa do ciclo:</strong> compilação das métricas dos 90 dias, das avaliações do Google e da origem de cada agendamento</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">10/03/2027</td><td data-label="Dia da semana">Quarta-feira</td><td data-label="Ação">Stories espontâneos de bastidor; responder comentários e DMs</td><td data-label="Responsável">Você · secretária/atendimento</td></tr>
-                      <tr><td data-label="Data"><span class="who">11/03/2027</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação">Post do Mês 3 às <strong>18h–21h</strong>. Análise do que mais compartilhou, salvou, gerou visita ao perfil, toque no link e agendamento, os temas e formatos que merecem continuar</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">11/03/2027</span></td><td data-label="Dia da semana">Quinta-feira</td><td data-label="Ação"><strong>Post do Mês 3, ordem 11: “Minha mãe teve câncer de mama. Eu vou ter também?”</strong> · Topo · Carrossel · 6 cards · <strong>18h-21h</strong>. Análise do que mais compartilhou, salvou, gerou visita ao perfil, toque no link e agendamento, os temas e formatos que merecem continuar no próximo ciclo</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">12/03/2027</td><td data-label="Dia da semana">Sexta-feira</td><td data-label="Ação">Conclusões do ciclo organizadas e enviadas para você, base da decisão do próximo ciclo</td><td data-label="Responsável">Maria/estratégia · Você</td></tr>
-                      <tr><td data-label="Data"><span class="who">13/03/2027</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação">Último post do Mês 3 às <strong>18h–21h</strong>, na cadência normal, fecha os 36 conteúdos do ciclo</td><td data-label="Responsável">Maria/estratégia</td></tr>
+                      <tr><td data-label="Data"><span class="who">13/03/2027</span></td><td data-label="Dia da semana">Sábado</td><td data-label="Ação"><strong>Último post do Mês 3, ordem 12: “Três meses respondendo vocês: o que eu mais ouvi”</strong> · Meio · Reel selfie · até 30s · <strong>18h-21h</strong>, fecha os 36 posts do ciclo</td><td data-label="Responsável">Maria/estratégia</td></tr>
                       <tr><td data-label="Data">14/03/2027</td><td data-label="Dia da semana">Domingo</td><td data-label="Ação">Stories espontâneos, bastidor, enquete ou caixinha</td><td data-label="Responsável">Você</td></tr>
                       <tr><td data-label="Data"><span class="who">15/03/2027</span></td><td data-label="Dia da semana">Segunda-feira</td><td data-label="Ação"><strong>Dia 90: Revisão final do ciclo e decisão do próximo ciclo de 90 dias</strong>, com os dados na mesa</td><td data-label="Responsável">Você · Maria/estratégia</td></tr>
                     </tbody>
@@ -2801,13 +2834,13 @@
                 </ul>
               </div>
               <div class="card">
-                <h3 style="margin-top:0">Carrossel · 5 a 6 cards</h3>
+                <h3 style="margin-top:0">Carrossel · 6 cards</h3>
                 <ul style="margin-bottom:0">
                   <li>Muito pouco texto por card: uma frase principal;</li>
                   <li>Ritmo muito rápido e visual;</li>
                   <li>Sua foto na capa e no último card;</li>
                   <li>Cards internos com mais fotografias;</li>
-                  <li>Tema técnico longo: dividir em mais de um conteúdo.</li>
+                  <li>O assunto técnico vive dentro dos cards: a headline, por fora, fala como a paciente.</li>
                 </ul>
               </div>
               <div class="card">
@@ -2824,6 +2857,16 @@
             </div>
 
             <div class="callout">
+              <p class="big">A divisão é 22 Reels e 14 carrosséis, e cada formato tem o seu trabalho.</p>
+              <ul>
+                <li><strong>22 Reels selfie de até 30s</strong> trazem a descoberta: a mediana do seu ano é de <strong>1.284 visualizações</strong>, e a maioria de quem assiste ainda não segue você. É o seu rosto que apresenta você para gente nova;</li>
+                <li><strong>14 carrosséis de 6 cards</strong> constroem a biblioteca salva: a mediana do seu ano é de <strong>917 visualizações</strong>, e é o formato que a paciente guarda para consultar de novo quando o exame chega;</li>
+                <li>Se você preferir focar só em carrosséis, a escolha é sua, e o calendário se ajusta. Só vale decidir sabendo que <strong>o resultado muda</strong>: sem os Reels, cai a descoberta de quem ainda não conhece você, e o crescimento passa a depender quase só de quem já está no perfil.</li>
+              </ul>
+              <p style="margin-bottom:0">Com os dois formatos, você não precisa escolher entre ser descoberta e ser guardada: os 36 posts fazem os dois trabalhos, 10 topo, 20 meio e 6 fundo.</p>
+            </div>
+
+            <div class="callout">
               <p class="big">Stories com texto na tela: a regra que protege o seu bastidor</p>
               <ul style="margin-bottom:0">
                 <li>Você coloca legenda ou texto na tela em todos os vídeos de bastidor, mesmo quando o vídeo é curto e espontâneo;</li>
@@ -2834,19 +2877,19 @@
 
             <div class="callout">
               <p class="big">Dois princípios novos de formato, vindos da <button type="button" class="xlink" data-goto="pesquisa">pesquisa de benchmarking</button></p>
-              <p><strong>1 · A resposta está no vídeo, não na legenda.</strong> A resposta precisa caber no vídeo, em até 30 segundos. Empurrar a resposta para a legenda (“leia 👇”) derruba a interação: o exemplo é Leisa Gaspary, com <strong>8 Reels recentes entre 26 e 62 curtidas</strong> nesse padrão. Se a resposta não couber em 30 segundos, o tema vira carrossel, nunca legenda longa.</p>
+              <p><strong>1 · A resposta está no vídeo, não na legenda.</strong> A resposta precisa caber no vídeo, em até 30 segundos. Empurrar a resposta para a legenda (“leia 👇”) derruba a interação: o exemplo é Leisa Gaspary, com <strong>8 Reels recentes entre 26 e 62 curtidas</strong> nesse padrão. Se a resposta não couber em 30 segundos, ela cabe nos 6 cards do carrossel, nunca em legenda longa.</p>
               <p style="margin-bottom:0"><strong>2 · Validar a resistência antes de acalmar.</strong> Antes do dado que acalma, nomear o que a paciente está sentindo: <em>“Eu sei, ninguém acorda animada para fazer mamografia”</em>, <em>“é normal pensar isso”</em>. A validação vem primeiro; o dado, depois, é essa ordem que faz a paciente ficar até o fim do vídeo.</p>
             </div>
 
             <details class="exp">
               <summary>As chamadas: no seu estilo <span class="hint">ver exemplos</span><span class="chev">▾</span></summary>
               <div class="exp-body">
-                <p>Manter o estilo que funciona: <strong>a pergunta exatamente como a paciente faria</strong>, a dúvida seguida de resposta curta, alternando com chamadas mais técnicas. No seu estilo:</p>
+                <p>Manter o estilo que funciona: <strong>a pergunta exatamente como a paciente faria</strong>, dor ou curiosidade, simples e sem termo técnico por fora. São as headlines do calendário novo, no seu estilo:</p>
                 <div class="grid grid-2">
-                  <blockquote class="q">“Toda mulher com câncer de mama precisa fazer quimioterapia?”</blockquote>
-                  <blockquote class="q">“Quer saber qual é o meu tipo de câncer de mama?”</blockquote>
-                  <blockquote class="q">“Quem define o tratamento do câncer de mama?”</blockquote>
-                  <blockquote class="q">“Dra., estou envergonhada porque passei por outro médico.”</blockquote>
+                  <blockquote class="q">“Recebi meu exame e veio alterado. E agora, doutora?”</blockquote>
+                  <blockquote class="q">“Sinto dor na mama todo mês. Isso pode ser câncer?”</blockquote>
+                  <blockquote class="q">“Veio escrito calcificação no meu resultado. O que é isso?”</blockquote>
+                  <blockquote class="q">“Nunca fui numa consulta dessas. O que vai acontecer comigo lá?”</blockquote>
                 </div>
                 <h3>CTAs: somente estes três</h3>
                 <p>
@@ -2874,19 +2917,19 @@
             </div>
 
             <details class="exp" open>
-              <summary>Os 10 ganchos prontos <span class="hint">ver os ganchos</span><span class="chev">▾</span></summary>
+              <summary>10 ganchos do calendário, prontos <span class="hint">ver os ganchos</span><span class="chev">▾</span></summary>
               <div class="exp-body">
                 <div class="hooks">
-                  <div class="hook"><span class="hn">1</span><div><div class="hq">“Essa alteração no meu exame é câncer?”</div><div class="hd"><b>Acalma:</b> a maioria das alterações investigadas é benigna. <b>Próximo passo:</b> investigar é o que transforma suspeita em resposta. <b>CTA:</b> “Procure avaliação.”</div></div></div>
-                  <div class="hook"><span class="hn">2</span><div><div class="hq">“Todo nódulo é câncer?”</div><div class="hd"><b>Acalma:</b> não, e nem todo nódulo tem a mesma chance de ser maligno. <b>Alerta:</b> nódulo novo ou que cresce merece investigação. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
-                  <div class="hook"><span class="hn">3</span><div><div class="hq">“Precisa de biópsia?”</div><div class="hd"><b>Acalma:</b> biópsia não é sentença, é a forma de saber, com certeza, o que a alteração é. <b>Próximo passo:</b> quem define a necessidade é a avaliação com o exame completo. <b>CTA:</b> “Procure avaliação.”</div></div></div>
-                  <div class="hook"><span class="hn">4</span><div><div class="hq">“Vou perder a mama?”</div><div class="hd"><b>Acalma:</b> hoje, muitos casos são tratados preservando a mama, e há procedimentos minimamente invasivos para situações selecionadas. <b>Próximo passo:</b> a conduta depende do tipo e do estágio. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
-                  <div class="hook"><span class="hn">5</span><div><div class="hq">“Toda mulher com câncer de mama precisa fazer quimioterapia?”</div><div class="hd"><b>Acalma:</b> não. O tratamento é definido pelo tipo do câncer e pelas características de cada caso. <b>Próximo passo:</b> entender o seu tipo é o primeiro passo. <b>CTA:</b> “Compartilhe com alguém.”</div></div></div>
-                  <div class="hook"><span class="hn">6</span><div><div class="hq">“Vou perder o cabelo?”</div><div class="hd"><b>Acalma:</b> nem todo tratamento inclui quimioterapia, e nem toda quimioterapia é igual. <b>Próximo passo:</b> pergunte sobre o seu plano de tratamento, etapa por etapa. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
-                  <div class="hook"><span class="hn">7</span><div><div class="hq">“Quem define o tratamento do câncer de mama?”</div><div class="hd"><b>Acalma:</b> a decisão é construída a partir do diagnóstico completo, não de um exame isolado. <b>Próximo passo:</b> leve todos os seus exames para a avaliação. <b>CTA:</b> “Procure avaliação.”</div></div></div>
-                  <div class="hook"><span class="hn">8</span><div><div class="hq">“Quer saber qual é o meu tipo de câncer de mama?”</div><div class="hd"><b>Acalma:</b> conhecer o tipo é o que permite um tratamento feito para você, não um tratamento genérico. <b>Alerta:</b> dois diagnósticos com o mesmo nome podem ter condutas diferentes. <b>CTA:</b> “Compartilhe com alguém.”</div></div></div>
-                  <div class="hook"><span class="hn">9</span><div><div class="hq">“Precisa de cirurgia?”</div><div class="hd"><b>Acalma:</b> nem toda alteração precisa de cirurgia, algumas são apenas acompanhadas, outras tratadas com procedimentos menores. <b>Próximo passo:</b> a decisão vem depois da investigação completa. <b>CTA:</b> “Procure avaliação.”</div></div></div>
-                  <div class="hook"><span class="hn">10</span><div><div class="hq">“Dra., estou envergonhada porque passei por outro médico.”</div><div class="hd"><b>Acalma:</b> buscar uma segunda avaliação não é desrespeito, é cuidado com a própria saúde. <b>Próximo passo:</b> traga seus exames e suas dúvidas, sem vergonha. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
+                  <div class="hook"><span class="hn">1</span><div><div class="hq">“Recebi meu exame e veio alterado. E agora, doutora?”</div><div class="hd"><b>Reel · Meio.</b> Você mostra que exame alterado é o começo da investigação, não o fim da história. <b>CTA:</b> “Procure avaliação.”</div></div></div>
+                  <div class="hook"><span class="hn">2</span><div><div class="hq">“Sinto dor na mama todo mês. Isso pode ser câncer?”</div><div class="hd"><b>Reel · Topo.</b> Você nomeia o medo que ela sente todo mês e separa o que observar do que investigar. <b>CTA:</b> “Compartilhe com alguém.”</div></div></div>
+                  <div class="hook"><span class="hn">3</span><div><div class="hq">“No meu exame estava escrito que minha mama é densa. Preciso me preocupar?”</div><div class="hd"><b>Reel · Meio.</b> O termo do laudo vira explicação simples, dentro do post, sem assustar. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
+                  <div class="hook"><span class="hn">4</span><div><div class="hq">“Saiu um líquido do meu mamilo. Isso é normal?”</div><div class="hd"><b>Carrossel · Meio.</b> Nos 6 cards, você organiza os sinais que pedem investigação, um por card. <b>CTA:</b> “Procure avaliação.”</div></div></div>
+                  <div class="hook"><span class="hn">5</span><div><div class="hq">“Nunca fui numa consulta dessas. O que vai acontecer comigo lá?”</div><div class="hd"><b>Carrossel · Fundo.</b> Você mostra a consulta passo a passo e baixa a barreira de quem nunca foi. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
+                  <div class="hook"><span class="hn">6</span><div><div class="hq">“Saí da consulta mais confusa do que entrei. Posso ouvir outra médica?”</div><div class="hd"><b>Reel · Meio.</b> Você acolhe a confusão dela e legitima a segunda opinião, sem julgamento. <b>CTA:</b> “Compartilhe com alguém.”</div></div></div>
+                  <div class="hook"><span class="hn">7</span><div><div class="hq">“Veio escrito calcificação no meu resultado. O que é isso?”</div><div class="hd"><b>Reel · Meio.</b> A palavra difícil do laudo ganha tradução em linguagem de consultório. <b>CTA:</b> “Procure avaliação.”</div></div></div>
+                  <div class="hook"><span class="hn">8</span><div><div class="hq">“Eu tenho medo da mamografia porque ouvi dizer que dói”</div><div class="hd"><b>Reel · Topo.</b> Você valida o medo antes de explicar o exame: a validação vem primeiro. <b>CTA:</b> “Compartilhe com alguém.”</div></div></div>
+                  <div class="hook"><span class="hn">9</span><div><div class="hq">“Doutora, eu tenho medo de fazer biópsia. Vai doer?”</div><div class="hd"><b>Reel · Meio.</b> Você responde à pergunta que ela tem vergonha de fazer em voz alta. <b>CTA:</b> “Leve essa dúvida para a consulta.”</div></div></div>
+                  <div class="hook"><span class="hn">10</span><div><div class="hq">“Moro longe. Dá para começar meu cuidado sem ir até aí?”</div><div class="hd"><b>Reel · Fundo.</b> Você mostra o primeiro passo de quem está longe, sem venda direta. <b>CTA:</b> “Procure avaliação.”</div></div></div>
                 </div>
               </div>
             </details>
@@ -3024,13 +3067,13 @@
           <div class="col">
             <span class="sec-pillar">Da estratégia ao plano</span>
             <div class="sec-head"><span class="sec-num">10</span><h2>Próximos passos</h2></div>
-            <p class="sec-sub">Quatro decisões liberam o início do plano. Com elas, a Fase 1 (semanas 1–2) começa imediatamente.</p>
+            <p class="sec-sub">Quatro decisões liberam o início do plano. Com elas, a Fase 1 (semanas 1-2) começa imediatamente.</p>
 
             <div class="steps-next">
-              <div class="step-next"><span class="nn">1</span><div><h3>Aprovar esta estratégia</h3><p>Objetivos, pilares, formatos e o plano de 90 dias passam a ser a referência única do conteúdo.</p></div></div>
+              <div class="step-next"><span class="nn">1</span><div><h3>Aprovar esta estratégia</h3><p>Objetivos, pilares, a divisão de 22 Reels e 14 carrosséis e o calendário dos 90 dias passam a ser a referência única do conteúdo.</p></div></div>
               <div class="step-next"><span class="nn">2</span><div><h3>Revisar a bio do Instagram</h3><p>Um ajuste simples de clareza e conformidade: incluir a palavra “Médica” e identificar a qual especialidade corresponde cada RQE (61630 e 70028), mantendo o restante da bio como está.</p></div></div>
               <div class="step-next"><span class="nn">3</span><div><h3>Liberar o acesso ao Google Meu Negócio</h3><p>Com o acesso, a ficha é estruturada na Fase 1, com fotos reais do consultório, e a rotina de avaliações entra no ar junto com o novo calendário.</p></div></div>
-              <div class="step-next"><span class="nn">4</span><div><h3>Agendar a primeira gravação em lote</h3><p>Uma hora, roteiros detalhados em mãos: os Reels de abertura das séries gravados de uma vez, e a constância deixa de depender de tempo sobrando.</p></div></div>
+              <div class="step-next"><span class="nn">4</span><div><h3>Agendar a primeira gravação em lote</h3><p>Uma hora, roteiros detalhados em mãos: os primeiros Reels do calendário gravados de uma vez, já com as headlines na voz da paciente, e a constância deixa de depender de tempo sobrando.</p></div></div>
             </div>
 
             <h3 style="margin-top:32px">O que não vamos fazer</h3>
